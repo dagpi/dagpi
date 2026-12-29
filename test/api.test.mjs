@@ -371,7 +371,7 @@ const to = (location, code = 302) => new Response(null, { status: code, headers:
 
 test('only listed hosts, https, no port, login or address tricks', () => {
   const { check } = source()
-  for (const ok of [P, 'https://github.com/torvalds.png', 'https://www.gravatar.com/avatar/x', 'https://fastly.picsum.photos/a']) check(ok)
+  for (const ok of [P, 'https://github.com/octocat.png', 'https://www.gravatar.com/avatar/x', 'https://fastly.picsum.photos/a']) check(ok)
   for (const no of [
     'http://cdn.discordapp.com/a.png', 'https://cdn.discordapp.com:8443/a.png', 'https://a:b@cdn.discordapp.com/a.png',
     'https://127.0.0.1/a.png', 'https://[::1]/a.png', 'https://2130706433/', 'https://localhost/', 'https://evil.com/cdn.discordapp.com',
@@ -394,7 +394,7 @@ test('hosts are asked for a small file', () => {
     [`${ATT}a.jpg?ex=1&is=2&hm=3&width=900&height=600`, 'https://media.discordapp.net/attachments/1/2/a.jpg?ex=1&is=2&hm=3&width=192&height=128&format=png'],
     [`${ATT}a.gif?ex=1&is=2&hm=3&width=300&height=300`, 'https://media.discordapp.net/attachments/1/2/a.gif?ex=1&is=2&hm=3&width=128&height=128'],
     ['https://media.discordapp.net/attachments/1/2/a.png?ex=1&width=800&height=400', 'https://media.discordapp.net/attachments/1/2/a.png?ex=1&width=256&height=128&format=png'],
-    ['https://github.com/torvalds.png', 'https://github.com/torvalds.png?size=128'],
+    ['https://github.com/octocat.png', 'https://github.com/octocat.png?size=128'],
     ['https://avatars.githubusercontent.com/u/9?v=4&s=460', 'https://avatars.githubusercontent.com/u/9?v=4&s=128'],
     ['https://www.gravatar.com/avatar/x?size=900', 'https://www.gravatar.com/avatar/x?s=128'],
     ['https://pbs.twimg.com/media/X?format=webp&name=orig', 'https://pbs.twimg.com/media/X?format=jpg&name=small'],
@@ -483,8 +483,8 @@ test('4 half encoded address and a stranger in between', () => {
 test('small repairs', async () => {
   const w = world()
   await triple(await w.get('/image/petpet/github/.png'), 404)
-  await w.get('/image/petpet/?github=%20torvalds%20')
-  assert.match(w.calls.at(-1), /github\.com\/torvalds\.png/)
+  await w.get('/image/petpet/?github=%20octocat%20')
+  assert.match(w.calls.at(-1), /github\.com\/octocat\.png/)
   assert.equal((await w.get('/data/fact', { method: 'POST' })).headers.get('allow'), 'GET, HEAD, OPTIONS')
   assert.equal((await w.get(`/image/petpet/?url=${P}`, { method: 'DELETE' })).headers.get('allow'), 'GET, HEAD, POST, OPTIONS')
   assert.equal(clientKey('::ffff:198.51.100.10'), '198.51.100.10')
@@ -598,9 +598,9 @@ test('extension, short GitHub form and other names for the picture', async () =>
     assert.equal((await w.get(`${path}?url=${P}`)).status, 200, path)
   }
   assert.equal(w.runs.find(r => r.raw.format === 'png').names[0], 'petpet')
-  for (const path of ['/image/petpet/github/torvalds.gif', '/image/petpet/github/torvalds', '/image/petpet/github/torvalds/', '/image/petpet/?github=torvalds']) {
+  for (const path of ['/image/petpet/github/octocat.gif', '/image/petpet/github/octocat', '/image/petpet/github/octocat/', '/image/petpet/?github=octocat']) {
     assert.equal((await w.get(path)).status, 200, path)
-    assert.equal(w.calls.at(-1), 'https://github.com/torvalds.png?size=256')
+    assert.equal(w.calls.at(-1), 'https://github.com/octocat.png?size=256')
   }
   for (const k of ['url', 'image', 'avatar']) assert.equal((await w.get(`/image/pixel?${k}=${P}`)).status, 200)
   assert.equal((await w.get(`/image/slap?github=a&github2=b`)).status, 200)
@@ -617,8 +617,8 @@ test('/source hands the untouched file to the website and to nobody else', async
   assert.equal(res.headers.get('cache-control'), 'no-store')
   assert.equal(res.headers.get('access-control-allow-origin'), '*')
   assert.deepEqual(new Uint8Array(await res.arrayBuffer()), GIF)
-  assert.equal((await w.get('/source?github=torvalds', from)).status, 200)
-  assert.equal(w.calls.at(-1), 'https://github.com/torvalds.png?size=512')
+  assert.equal((await w.get('/source?github=octocat', from)).status, 200)
+  assert.equal(w.calls.at(-1), 'https://github.com/octocat.png?size=512')
   assert.equal(w.runs.length, 0)
   assert.equal(w.cache.kept.size, 0)
   const asked = w.calls.length
