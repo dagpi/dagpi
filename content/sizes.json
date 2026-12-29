@@ -1,0 +1,150 @@
+[
+ {
+  "slug": "discord-emoji",
+  "name": "Discord Custom Emoji",
+  "maxBytes": 262144,
+  "width": 128,
+  "height": 128,
+  "maxFrames": null,
+  "maxSeconds": null,
+  "formats": [
+   "JPEG",
+   "PNG",
+   "GIF",
+   "WebP",
+   "AVIF"
+  ],
+  "notes": "Discord accepts custom emoji files up to 256 KiB (262,144 bytes), still or moving, and asks for an image of 128x128 pixels. For a moving emoji the file size is the limit you will meet first.",
+  "sources": [
+   {
+    "url": "https://discord.com/developers/docs/resources/emoji#create-guild-emoji",
+    "quote": "Emojis and animated emojis have a maximum file size of 256 KiB."
+   },
+   {
+    "url": "https://discord.com/developers/docs/resources/emoji#emoji-object-emoji-formats",
+    "quote": "Emoji can be uploaded as JPEG, PNG, GIF, WebP, and AVIF formats."
+   },
+   {
+    "url": "https://discord.com/developers/docs/resources/emoji#create-guild-emoji-json-params",
+    "quote": "the 128x128 emoji image"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "slug": "discord-sticker",
+  "name": "Discord Server Sticker",
+  "maxBytes": 524288,
+  "width": 320,
+  "height": 320,
+  "maxFrames": null,
+  "maxSeconds": 5,
+  "formats": [
+   "PNG",
+   "APNG",
+   "GIF",
+   "Lottie JSON"
+  ],
+  "notes": "Discord server stickers must be 320x320 pixels and at most 512 KiB (524,288 bytes). A moving sticker can run for 5 seconds. Lottie JSON uploads need a Verified or Partnered server.",
+  "sources": [
+   {
+    "url": "https://discord.com/developers/docs/resources/sticker#create-guild-sticker",
+    "quote": "constrained to 5 seconds in length for animated stickers"
+   },
+   {
+    "url": "https://discord.com/developers/docs/resources/sticker#create-guild-sticker",
+    "quote": "and 320 x 320 pixels."
+   },
+   {
+    "url": "https://discord.com/developers/docs/resources/sticker#create-guild-sticker-form-params",
+    "quote": "PNG, APNG, GIF, or Lottie JSON file, max 512 KiB"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "slug": "slack-emoji",
+  "name": "Slack Custom Emoji",
+  "maxBytes": 131072,
+  "width": null,
+  "height": null,
+  "maxFrames": 50,
+  "maxSeconds": null,
+  "formats": [
+   "JPG",
+   "PNG",
+   "GIF"
+  ],
+  "notes": "Slack asks for square images under 128 KB (131,072 bytes) with a transparent background, as JPG, PNG or GIF. A moving GIF can have up to 50 frames.",
+  "sources": [
+   {
+    "url": "https://slack.com/help/articles/206870177-Add-custom-emoji-and-aliases-to-your-workspace",
+    "quote": "Square images under 128KB and with transparent backgrounds work best."
+   },
+   {
+    "url": "https://slack.com/help/articles/206870177-Add-custom-emoji-and-aliases-to-your-workspace",
+    "quote": "Images can be in JPG, PNG, or GIF format."
+   },
+   {
+    "url": "https://slack.com/help/articles/206870177-Add-custom-emoji-and-aliases-to-your-workspace",
+    "quote": "GIFs can include up to 50 frames."
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "slug": "twitch-emote",
+  "name": "Twitch Emote",
+  "maxBytes": 1048576,
+  "width": 112,
+  "height": 112,
+  "maxFrames": 60,
+  "maxSeconds": null,
+  "formats": [
+   "PNG",
+   "GIF"
+  ],
+  "notes": "Twitch accepts PNG for static emotes and GIF for animated emotes. In auto-resize mode, upload one square file between 112x112px and 4096x4096px up to 1MB (1,048,576 bytes). In manual mode, upload 28x28px, 56x56px, and 112x112px files (max 512KB per animated GIF). Animated GIFs cannot exceed 60 frames or flash more than 3 times per second.",
+  "sources": [
+   {
+    "url": "https://help.twitch.tv/s/article/emote-guidelines",
+    "quote": "Single image file between 112 x 112px and 4096 x 4096px"
+   },
+   {
+    "url": "https://help.twitch.tv/s/article/animated-emotes",
+    "quote": "GIF images cannot be more than 60 frames"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "slug": "teams-emoji",
+  "name": "Microsoft Teams Custom Emoji",
+  "maxBytes": 262144,
+  "width": null,
+  "height": null,
+  "maxFrames": null,
+  "maxSeconds": null,
+  "formats": [
+   "JPEG",
+   "PNG",
+   "GIF"
+  ],
+  "notes": "Microsoft Teams accepts JPEG, PNG, or GIF uploads for custom emoji. Microsoft recommends square images under 256 KB (262,144 bytes) and compresses what you upload.",
+  "sources": [
+   {
+    "url": "https://support.microsoft.com/en-us/teams/chat/use-custom-emoji-in-microsoft-teams",
+    "quote": "Upload JPEG, PNG, or GIF files."
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/chat/use-custom-emoji-in-microsoft-teams",
+    "quote": "Images will be compressed; select files under 256K."
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/teams/chat/use-custom-emoji-in-microsoft-teams",
+    "quote": "We recommend using square images."
+   }
+  ],
+  "checked": "2026-12-29"
+ }
+]

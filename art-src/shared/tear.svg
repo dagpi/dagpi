@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- Flies off to the lower left; flip for the other eye. Line is 34 so it reads as 14 when drawn at about 0.4 of the scene. -->
+<g stroke="#1E2328" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+<path d="M310 36c-2 74 26 124 10 208-18 80-72 126-140 114-70-14-104-76-86-146 24-88 144-104 216-176z" fill="#8CCBEA"/>
+<path d="M410 306c4 48 56 74 50 122-6 40-42 54-74 46-34-10-48-42-38-76 12-36 50-50 62-92z" fill="#8CCBEA"/>
+</g>
+<path d="M142 240c-10 32 0 56 26 68" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round"/>
+</svg>

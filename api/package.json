@@ -1,0 +1,1 @@
+{ "name": "dagpi-api", "private": true, "type": "module", "devDependencies": { "cf": "*", "wrangler": "*" } }

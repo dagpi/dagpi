@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- Line is heavy because it is drawn at about a sixth of the scene. -->
+<g stroke="#1E2328" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+<path d="M236 240C160 100 40 110 60 200C74 262 160 280 236 268zM282 240C330 90 460 84 460 180C458 250 370 280 290 268z" fill="#8CCBEA"/>
+<path d="M186 330L120 388M200 400L150 470M330 330L396 388M316 400L366 470" fill="none"/>
+<path d="M258 216C316 216 338 280 334 336C330 402 300 446 258 446S186 402 182 336C180 280 200 216 258 216z" fill="#1E2328"/>
+</g>
+<circle cx="226" cy="262" r="26" fill="#C22F1F"/><circle cx="292" cy="262" r="26" fill="#C22F1F"/>
+</svg>

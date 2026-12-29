@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- Sits level here, the effect tilts it. The brim's right end is at 452, 190. -->
+<g stroke="#1E2328" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 178C146 116 152 60 176 34C190 18 216 22 240 34C252 40 262 40 274 33C300 18 330 16 344 36C364 66 366 122 362 178C300 200 212 200 150 178z" fill="#7A4B2B"/>
+<path d="M148 176C146 160 146 146 147 130C210 150 302 150 363 129C364 146 364 160 362 178C300 200 210 198 148 176z" fill="#C22F1F"/>
+<path d="M150 170C98 160 56 166 50 184C44 206 96 224 164 232C230 238 300 238 366 229C424 220 470 202 463 182C456 164 414 160 362 170C300 192 212 192 150 170z" fill="#7A4B2B"/>
+</g>
+<path d="M176 92C178 76 182 64 190 54" fill="none" stroke="#B0764A" stroke-width="12" stroke-linecap="round"/>
+<path d="M240 58C242 76 248 88 258 96C266 88 272 76 272 60" fill="none" stroke="#1E2328" stroke-width="9" stroke-linecap="round"/>
+<path d="M84 196C130 212 210 218 270 217" fill="none" stroke="#B0764A" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- The screen is empty: the picture is drawn first, under the set. -->
+<g fill="none" stroke-linecap="round"><path d="M214 118L118 26M262 118L352 20" stroke="#1E2328" stroke-width="22"/><path d="M214 118L118 26M262 118L352 20" stroke="#9AA5AD" stroke-width="6"/></g>
+<g stroke="#1E2328" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="116" cy="25" r="15" fill="#C22F1F"/><circle cx="354" cy="22" r="15" fill="#C22F1F"/>
+<path d="M176 122C178 88 298 88 300 122z" fill="#55606A"/>
+<path d="M104 462L84 504M408 462L428 504" fill="none" stroke-width="26"/>
+<path fill-rule="evenodd" d="M62 112C170 107 340 107 450 112C482 114 497 130 499 160C503 250 503 330 499 420C497 452 482 466 450 468C340 473 170 473 62 468C30 466 15 452 13 420C9 330 9 250 13 160C15 130 30 114 62 112zM88 142C58 143 47 154 45 182C41 250 41 330 45 398C47 426 58 437 88 438C160 443 260 443 332 438C362 437 373 426 375 398C379 330 379 250 375 182C373 154 362 143 332 142C260 137 160 137 88 142z" fill="#5FBFB0"/>
+</g>
+<path fill-rule="evenodd" d="M88 142C58 143 47 154 45 182C41 250 41 330 45 398C47 426 58 437 88 438C160 443 260 443 332 438C362 437 373 426 375 398C379 330 379 250 375 182C373 154 362 143 332 142C260 137 160 137 88 142zM96 156C70 157 61 166 60 190C56 250 56 330 60 390C61 414 70 423 96 424C166 428 254 428 324 424C350 423 359 414 360 390C364 330 364 250 360 190C359 166 350 157 324 156C254 152 166 152 96 156z" fill="#1E2328"/>
+<path d="M40 128C120 122 330 121 440 126M27 180C29 156 34 140 46 134" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+<g stroke="#1E2328" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="437" cy="186" r="27" fill="#F5B93A"/><circle cx="437" cy="262" r="27" fill="#fff"/>
+<path d="M437 186L449 169M437 262L423 247" fill="none" stroke-width="10"/>
+<path d="M412 324H462M412 350H462M412 376H462M412 402H462" fill="none" stroke-width="10"/>
+</g>
+</svg>

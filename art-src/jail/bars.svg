@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- The bars at 136 and 376 are the ones shared/hand-grip-left and -right hold. -->
+<g stroke="#1E2328" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="#9AA5AD">
+<path d="M3 -20c2 180-3 360 1 552h26c-3-190 2-372-1-552z"/>
+<path d="M124 -20c-3 180 2 360-1 552h26c3-190-2-372 1-552z"/>
+<path d="M243 -20c2 180-2 360 0 552h26c2-190-2-372 0-552z"/>
+<path d="M362 -20c3 180-2 360 1 552h26c-3-190 2-372-1-552z"/>
+<path d="M484 -20c-3 180 2 360-1 552h26c3-190-2-372 1-552z"/>
+</g>
+<path d="M19 0c2 170-3 340 1 512M140 0c-3 170 2 340-1 512M259 0c2 170-2 340 0 512M378 0c3 170-2 340 1 512M500 0c-3 170 2 340-1 512" fill="none" stroke="#7E878E" stroke-width="9"/>
+<g stroke="#1E2328" stroke-width="14" stroke-linejoin="round" fill="#9AA5AD">
+<path d="M-20 15c180-4 360 3 552-1v34c-190 4-370-3-552 1z"/>
+<path d="M-20 464c180 4 360-3 552 1v34c-190-4-370 3-552-1z"/>
+</g>
+<path d="M-10 38c180-3 350 3 532-1M-10 489c180 3 350-3 532 1" fill="none" stroke="#7E878E" stroke-width="9"/>
+<g fill="#1E2328"><circle cx="76" cy="31" r="6"/><circle cx="196" cy="32" r="6"/><circle cx="316" cy="32" r="6"/><circle cx="436" cy="31" r="6"/><circle cx="196" cy="482" r="6"/><circle cx="316" cy="482" r="6"/></g>
+</svg>

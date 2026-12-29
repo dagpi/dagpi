@@ -1,0 +1,402 @@
+[
+ {
+  "category": "tech",
+  "joke": "Are you a semicolon? I've spent all night looking for you, and nothing works without you."
+ },
+ {
+  "category": "tech",
+  "joke": "Are you my Wi-Fi? Because I get a stronger connection whenever I'm closer to you."
+ },
+ {
+  "category": "tech",
+  "joke": "You must be a merge conflict, because I can't move on until I've dealt with you."
+ },
+ {
+  "category": "tech",
+  "joke": "Are you a software update? You showed up at a bad time, and I still said yes."
+ },
+ {
+  "category": "tech",
+  "joke": "I'd close all 47 of my tabs for you."
+ },
+ {
+  "category": "tech",
+  "joke": "Are you a cache? You keep things quick, and you remember what I forget."
+ },
+ {
+  "category": "tech",
+  "joke": "You're the only notification I'd turn the sound on for."
+ },
+ {
+  "category": "tech",
+  "joke": "Are you two-factor authentication? I had to try twice, and I feel safer now."
+ },
+ {
+  "category": "tech",
+  "joke": "If you were a password, I'd never use \"remember me\". I'd want to type you every time."
+ },
+ {
+  "category": "tech",
+  "joke": "Are you a bug? You weren't in the plan, and now everything depends on you."
+ },
+ {
+  "category": "tech",
+  "joke": "You must be dark mode, because my eyes relax when you turn up."
+ },
+ {
+  "category": "tech",
+  "joke": "Is your name Ctrl+S? Because I'd hate to lose you."
+ },
+ {
+  "category": "tech",
+  "joke": "Are you a progress bar? I could watch you for an hour, and I'd believe every minute of it."
+ },
+ {
+  "category": "tech",
+  "joke": "You're like clean code. I understood you straight away, and I'm nervous about touching anything."
+ },
+ {
+  "category": "tech",
+  "joke": "Are you the cloud? I have no idea how you work, and I trust you with everything."
+ },
+ {
+  "category": "food",
+  "joke": "Are you the last slice of pizza? Everyone's being polite, but I'm not."
+ },
+ {
+  "category": "food",
+  "joke": "Are you a kitchen timer? Because I drop everything the moment you call."
+ },
+ {
+  "category": "food",
+  "joke": "You must be the corner piece of the lasagne. I'd fight my own family for you."
+ },
+ {
+  "category": "food",
+  "joke": "If we were toast, I'd want to pop up at the same time."
+ },
+ {
+  "category": "food",
+  "joke": "Are you garlic bread? I said I'd only have a little of your time, and look at me."
+ },
+ {
+  "category": "food",
+  "joke": "You're the marshmallow that didn't fall in the fire."
+ },
+ {
+  "category": "food",
+  "joke": "Are you a fresh pot of coffee? People get nicer when you enter the room."
+ },
+ {
+  "category": "food",
+  "joke": "I'd share my chips with you, and I'd like you to know I have never said that before."
+ },
+ {
+  "category": "food",
+  "joke": "Are you soup? It's a cold night, and I've been thinking about you since noon."
+ },
+ {
+  "category": "food",
+  "joke": "You must be the good cookie in the tin, because I had to look under two layers to find you."
+ },
+ {
+  "category": "food",
+  "joke": "Are you a recipe? I'd skip the life story for anyone else, but I'd read all of yours."
+ },
+ {
+  "category": "food",
+  "joke": "If you were a pancake, you'd be the second one. The one that comes out right."
+ },
+ {
+  "category": "food",
+  "joke": "Are you cheese? You go with everything I had planned."
+ },
+ {
+  "category": "food",
+  "joke": "You're the chocolate I hid from myself and then found on a Tuesday."
+ },
+ {
+  "category": "food",
+  "joke": "Are you a lunch break? I've been watching the clock for you."
+ },
+ {
+  "category": "animals",
+  "joke": "My cat doesn't like anyone, and she just asked for your number."
+ },
+ {
+  "category": "animals",
+  "joke": "Are you a golden retriever? Because everyone smiles the second you walk in."
+ },
+ {
+  "category": "animals",
+  "joke": "If I were a dog, my tail would be giving me away right now."
+ },
+ {
+  "category": "animals",
+  "joke": "Are you a penguin? I'd like to give you a pebble and see where it goes."
+ },
+ {
+  "category": "animals",
+  "joke": "I must be a goldfish, because every time I turn around it's the first time I've seen you."
+ },
+ {
+  "category": "animals",
+  "joke": "Are you a cat in a sunny window? I'd rearrange my whole day so I don't disturb you."
+ },
+ {
+  "category": "animals",
+  "joke": "You must be a rare bird. I've gone quiet, and I'm trying not to step on a twig."
+ },
+ {
+  "category": "animals",
+  "joke": "Are you an otter? I'd hold your hand so we don't drift apart."
+ },
+ {
+  "category": "animals",
+  "joke": "If we were snails, I'd have started walking to you last spring."
+ },
+ {
+  "category": "animals",
+  "joke": "My parrot has learned your name. I should probably explain why."
+ },
+ {
+  "category": "animals",
+  "joke": "Are you a hedgehog? I'd wait for as long as it takes you to uncurl."
+ },
+ {
+  "category": "animals",
+  "joke": "I'm like a crow. If I like you, I'll keep bringing you small shiny things."
+ },
+ {
+  "category": "space",
+  "joke": "Are you a comet? If I miss you tonight, I have to wait 76 years."
+ },
+ {
+  "category": "space",
+  "joke": "Are you a launch window? The timing is tiny, and I'm not going to waste it."
+ },
+ {
+  "category": "space",
+  "joke": "You must be a planet, because I've been going around in circles since you arrived."
+ },
+ {
+  "category": "space",
+  "joke": "If you were a constellation, I'd finally learn to read the sky."
+ },
+ {
+  "category": "space",
+  "joke": "Are you the Moon? You make me look up from my phone."
+ },
+ {
+  "category": "space",
+  "joke": "I'd give up my seat on the rocket if you were staying here."
+ },
+ {
+  "category": "space",
+  "joke": "Are you a satellite? You passed over once, and I've been checking the schedule ever since."
+ },
+ {
+  "category": "space",
+  "joke": "You're so far out of my orbit that I'd need to borrow someone's telescope to say hi. Hi."
+ },
+ {
+  "category": "space",
+  "joke": "Are you a solar eclipse? Everyone stopped what they were doing, and I forgot my glasses."
+ },
+ {
+  "category": "space",
+  "joke": "If gravity takes the day off, I'd still end up next to you."
+ },
+ {
+  "category": "books",
+  "joke": "Are you a library book? I'd renew you until they called me."
+ },
+ {
+  "category": "books",
+  "joke": "You must be chapter one, because I've already canceled my evening."
+ },
+ {
+  "category": "books",
+  "joke": "If you were a bookmark, I'd never lose my place."
+ },
+ {
+  "category": "books",
+  "joke": "Are you a footnote? You're the part I actually came here to read."
+ },
+ {
+  "category": "books",
+  "joke": "I'd lend you my favorite book and not even ask for it back until Thursday."
+ },
+ {
+  "category": "books",
+  "joke": "Are you a cliffhanger? I'm not going to sleep until I know what happens."
+ },
+ {
+  "category": "books",
+  "joke": "You're the plot twist I should have seen coming."
+ },
+ {
+  "category": "books",
+  "joke": "If you were a dictionary, you'd add something to every conversation I have."
+ },
+ {
+  "category": "books",
+  "joke": "Are you a second-hand bookshop? I only came in for a minute, and that was three hours ago."
+ },
+ {
+  "category": "music",
+  "joke": "Are you a chorus? I met you once, and you've been in my head all day."
+ },
+ {
+  "category": "music",
+  "joke": "You must be a vinyl record. I'd be careful with you, and I'd tell everyone you sound warmer."
+ },
+ {
+  "category": "music",
+  "joke": "If you were a song, I'd stay in the parked car until you finished."
+ },
+ {
+  "category": "music",
+  "joke": "Are you a drum solo? My heart just lost count."
+ },
+ {
+  "category": "music",
+  "joke": "I'd learn the bass for you, and nobody learns the bass for attention."
+ },
+ {
+  "category": "music",
+  "joke": "Are you a playlist? I'd like to know what order you go in."
+ },
+ {
+  "category": "music",
+  "joke": "You're the harmony. I've been humming half a tune for years."
+ },
+ {
+  "category": "music",
+  "joke": "Are you a tuning fork? Everything feels in tune when you're around."
+ },
+ {
+  "category": "travel",
+  "joke": "Are you a delayed train? I've waited this long, so I'm not leaving now."
+ },
+ {
+  "category": "travel",
+  "joke": "You must be an upgrade, because I don't know what I did to deserve this seat."
+ },
+ {
+  "category": "travel",
+  "joke": "If you were a suitcase, I'd wait at the belt until everyone else had gone."
+ },
+ {
+  "category": "travel",
+  "joke": "Are you a map? I turned you round once, and now I know where I am."
+ },
+ {
+  "category": "travel",
+  "joke": "I'd take the middle seat for you. On a long flight."
+ },
+ {
+  "category": "travel",
+  "joke": "Are you a passport stamp? You took two seconds, and I'll show everyone."
+ },
+ {
+  "category": "travel",
+  "joke": "You're the view that isn't in the guidebook."
+ },
+ {
+  "category": "travel",
+  "joke": "Are you a shortcut? I wasn't planning to come this way, and I'm glad I did."
+ },
+ {
+  "category": "travel",
+  "joke": "If we got lost together, I'd turn my phone off to save us from being found."
+ },
+ {
+  "category": "travel",
+  "joke": "Are you a window seat? I'd trade both of my armrests."
+ },
+ {
+  "category": "school",
+  "joke": "Are you extra credit? I don't need you to pass, but I'd stay up all night for you."
+ },
+ {
+  "category": "school",
+  "joke": "You must be a fire drill, because you made everyone forget the lesson."
+ },
+ {
+  "category": "school",
+  "joke": "If you were homework, I'd hand you in early and ask for more."
+ },
+ {
+  "category": "school",
+  "joke": "Are you a protractor? You've seen me from every angle, and you're still here."
+ },
+ {
+  "category": "school",
+  "joke": "You're like the last day of term. I've been counting."
+ },
+ {
+  "category": "school",
+  "joke": "Are you the answer to question seven? I've been staring at it, and it was simple the whole time."
+ },
+ {
+  "category": "school",
+  "joke": "I'd let you borrow my good pen. The good one."
+ },
+ {
+  "category": "school",
+  "joke": "Are you a group project? No? Then I'd actually enjoy working on this with you."
+ },
+ {
+  "category": "everyday",
+  "joke": "Are you a parking space right outside the door? I don't believe my luck, and I'm checking for signs."
+ },
+ {
+  "category": "everyday",
+  "joke": "You must be a warm towel, because I don't want this moment to end and I have to be somewhere."
+ },
+ {
+  "category": "everyday",
+  "joke": "Are you a sock from the dryer? I thought your match was gone, but here I am."
+ },
+ {
+  "category": "everyday",
+  "joke": "If you were a line, I'd join before I knew what it was for."
+ },
+ {
+  "category": "everyday",
+  "joke": "Are you a snooze button? I'd like nine more minutes with you."
+ },
+ {
+  "category": "everyday",
+  "joke": "You're like finding money in a winter coat. I wasn't looking, and it made my month."
+ },
+ {
+  "category": "everyday",
+  "joke": "Are you a sofa? I planned to go out tonight, but I've changed my mind."
+ },
+ {
+  "category": "everyday",
+  "joke": "I'm not saying it's fate, but my umbrella broke just as you walked by with yours."
+ },
+ {
+  "category": "everyday",
+  "joke": "Are you a jigsaw? I've got a gap, and you've got interesting edges."
+ },
+ {
+  "category": "everyday",
+  "joke": "You must be a green light, because my whole day just started moving."
+ },
+ {
+  "category": "everyday",
+  "joke": "Are you a spare key? I'd trust you with the house."
+ },
+ {
+  "category": "everyday",
+  "joke": "If you were a weather forecast, I'd plan the picnic."
+ },
+ {
+  "category": "everyday",
+  "joke": "Are you a jar lid? I'm willing to look silly in front of everyone until this opens up."
+ }
+]

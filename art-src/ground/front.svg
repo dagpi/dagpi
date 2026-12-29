@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- The lawn in front of the picture. It covers the lower fifth of the scene. -->
+<g stroke="#1E2328" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-30 470h580v70H-30z" fill="#7A4B2B"/>
+<path d="M-30 450l22-44 20 32 22-50 18 46 30-34 16 36 24-56 22 54 34-30 14 32 28-58 20 56 28-34 20 36 26-60 22 58 30-30 16 32 24-54 24 54 28-34 18 34 26-52 20 50 34-28 32 40v30c-44 16-84-6-126 6-42 12-80-10-124 2-42 12-86-10-128 0-46 12-86-8-130 0-22 4-44 0-62-6z" fill="#5E9E4A"/>
+</g>
+<path d="M96 494v1M218 502v1M350 496v1M446 502v1" stroke="#55331d" stroke-width="14" stroke-linecap="round"/>
+</svg>

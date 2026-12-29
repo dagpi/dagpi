@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M352 400C440 420 500 380 474 322C460 292 440 282 452 236" stroke="#1E2328" stroke-width="40"/>
+<path d="M352 400C440 420 500 380 474 322C460 292 440 282 452 236" stroke="#C22F1F" stroke-width="14"/>
+<path d="M462 154C436 174 418 202 414 234C430 226 442 228 452 242C464 230 478 230 494 240C494 206 484 176 462 154z" fill="#C22F1F" stroke="#1E2328" stroke-width="14"/>
+</g>
+</svg>

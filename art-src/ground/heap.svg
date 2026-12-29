@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- Dug up soil. The effect stretches it while something pushes from below. -->
+<path d="M66 470c10-26 34-34 56-34 14-24 44-32 72-26 22-20 66-22 88-4 30-12 68-2 82 22 34-4 70 10 84 42-60 18-320 18-382 0z" fill="#7A4B2B" stroke="#1E2328" stroke-width="14" stroke-linejoin="round"/>
+<path d="M118 460c-8-10 4-20 16-18M226 432c14-8 30-6 38 2M330 452c12-8 30-6 38 4M176 462v1M292 462v1" fill="none" stroke="#55331d" stroke-width="12" stroke-linecap="round"/>
+</svg>

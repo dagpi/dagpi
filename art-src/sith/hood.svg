@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- The opening is empty: the picture is drawn first, under the hood. -->
+<path fill-rule="evenodd" d="M258 8C140 8 78 104 66 226C58 330 26 420-30 480V560H542V480C486 420 456 330 448 226C436 104 374 8 258 8zM256 100C178 102 128 184 128 282C128 372 184 446 256 470C328 446 384 372 384 282C384 184 334 102 256 100z" fill="#333B43" stroke="#1E2328" stroke-width="14" stroke-linejoin="round"/>
+<path fill-rule="evenodd" d="M256 62C158 64 98 160 98 278C98 384 170 470 256 498C342 470 414 384 414 278C414 160 354 64 256 62zM256 100C178 102 128 184 128 282C128 372 184 446 256 470C328 446 384 372 384 282C384 184 334 102 256 100z" fill="#1E2328"/>
+<g fill="none" stroke="#1E2328" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path d="M84 330C78 390 58 440 22 492M430 330C436 390 456 440 490 492M118 420C122 456 116 488 104 520M396 420C392 456 398 488 410 520M196 492C206 502 210 512 210 524M316 492C306 502 302 512 302 524"/>
+</g>
+<g fill="none" stroke="#55606A" stroke-width="11" stroke-linecap="round"><path d="M96 190C108 110 158 52 226 38M72 304C68 350 56 388 38 420M150 470C154 484 154 498 150 512"/></g>
+</svg>

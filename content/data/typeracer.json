@@ -1,0 +1,602 @@
+[
+ {
+  "sentence": "The baker opened the shop at five and sold the first loaf to a man who had not slept yet."
+ },
+ {
+  "sentence": "Nobody noticed the clock had stopped until the train left without half of the passengers."
+ },
+ {
+  "sentence": "She folded the map twice, put it in her coat, and walked in the opposite direction."
+ },
+ {
+  "sentence": "Rain kept tapping on the tin roof while the kettle slowly made up its mind to boil."
+ },
+ {
+  "sentence": "A small dog guarded the gate with great pride and absolutely no training whatsoever."
+ },
+ {
+  "sentence": "The old lighthouse keeper wrote one line in his log every night, and it was always the same."
+ },
+ {
+  "sentence": "If you want to learn a city quickly, get lost in it before breakfast and ask for coffee."
+ },
+ {
+  "sentence": "My grandfather repaired radios, and he could name the fault before he took off the back cover."
+ },
+ {
+  "sentence": "The museum was quiet except for one floorboard that complained about every single visitor."
+ },
+ {
+  "sentence": "Seventeen geese crossed the road in a perfect line, and the traffic waited without a sound."
+ },
+ {
+  "sentence": "He typed the whole letter, read it once, and then deleted everything except her name."
+ },
+ {
+  "sentence": "The river had frozen near the banks, but the middle still moved like dark glass."
+ },
+ {
+  "sentence": "We painted the kitchen yellow on a Sunday and spent the rest of the week finding drips."
+ },
+ {
+  "sentence": "There is a shop on the corner that sells only buttons, and it has been busy for forty years."
+ },
+ {
+  "sentence": "The last bus was empty, so the driver sang all the way back to the depot."
+ },
+ {
+  "sentence": "Every spring the swallows return to the same barn and argue about the same beam."
+ },
+ {
+  "sentence": "Keep your elbows in, look at the far bank, and do not stop paddling when it gets loud."
+ },
+ {
+  "sentence": "The recipe called for patience, two eggs, and a pan that was older than both of us."
+ },
+ {
+  "sentence": "Her handwriting leaned to the right, as if every word was in a hurry to reach the margin."
+ },
+ {
+  "sentence": "A good knot should be easy to tie, hard to slip, and simple to undo with cold hands."
+ },
+ {
+  "sentence": "The cat inspected each moving box carefully before choosing the one we needed most."
+ },
+ {
+  "sentence": "On clear nights you can see the ferry lights from the hill behind the school."
+ },
+ {
+  "sentence": "He bought a second-hand piano and found a concert ticket from 1964 under the keys."
+ },
+ {
+  "sentence": "The wind picked up around noon and carried somebody's hat across three gardens."
+ },
+ {
+  "sentence": "Our teacher drew a perfect circle on the board and then pretended it was nothing special."
+ },
+ {
+  "sentence": "The bridge hums when the wind comes from the north, and the locals call it singing."
+ },
+ {
+  "sentence": "I left my umbrella on the train so often that the staff started to greet it by name."
+ },
+ {
+  "sentence": "The market smells of oranges, wet wood, and the first fish of the morning."
+ },
+ {
+  "sentence": "She learned to juggle during the winter, and by March no fruit in the house was safe."
+ },
+ {
+  "sentence": "The engine coughed twice, thought about it, and then ran smoothly for eleven hours."
+ },
+ {
+  "sentence": "Write the difficult email first, because it will not get any shorter while you wait."
+ },
+ {
+  "sentence": "The gardener spoke to his tomatoes every evening, and he swore that they listened."
+ },
+ {
+  "sentence": "A paper boat sailed the length of the gutter and disappeared under the parked cars."
+ },
+ {
+  "sentence": "The library let us borrow anything except the ladder, which was the thing we wanted."
+ },
+ {
+  "sentence": "Two brothers opened a cafe with five chairs and a rule against talking about work."
+ },
+ {
+  "sentence": "The mountain looked close in the morning and twice as far away by the afternoon."
+ },
+ {
+  "sentence": "He counted the stairs each time, although the number had never once changed."
+ },
+ {
+  "sentence": "The storm knocked out the power, so the whole street met outside with candles and soup."
+ },
+ {
+  "sentence": "There were nine jars on the shelf, and only one of them had an honest label."
+ },
+ {
+  "sentence": "The sailor carried a compass that pointed slightly wrong, and he knew exactly how wrong."
+ },
+ {
+  "sentence": "A friendly argument about pancakes lasted from the first course until the taxi came."
+ },
+ {
+  "sentence": "The snow covered the footpath, so we followed the tracks of a very confident fox."
+ },
+ {
+  "sentence": "Someone had written a phone number on the wall asking whoever found it to call."
+ },
+ {
+  "sentence": "The clockmaker wore two watches and trusted neither of them before ten in the morning."
+ },
+ {
+  "sentence": "We measured the room three times and still bought a carpet that was one hand too short."
+ },
+ {
+  "sentence": "The tide leaves small gifts on the beach, and most of them turn out to be plastic."
+ },
+ {
+  "sentence": "The bus stop had a new bench, and by evening it already had a regular customer."
+ },
+ {
+  "sentence": "He practised the speech in the car until the windscreen knew it by heart."
+ },
+ {
+  "sentence": "The tailor said nothing, raised one eyebrow, and quietly added two more pins."
+ },
+ {
+  "sentence": "A long table, a loud family, and one chair that wobbles are enough for a good dinner."
+ },
+ {
+  "sentence": "The owl sat on the goalpost for the entire second half and left before the whistle."
+ },
+ {
+  "sentence": "Her suitcase was full of books, which explained both the weight and the smile."
+ },
+ {
+  "sentence": "The first draft was bad in an interesting way, and that was all she needed."
+ },
+ {
+  "sentence": "Please close the gate behind you, because the goat has read the timetable."
+ },
+ {
+  "sentence": "The village has one road in, one road out, and a very slow tractor on both."
+ },
+ {
+  "sentence": "The pilot dimmed the cabin lights and the whole plane fell asleep over the desert."
+ },
+ {
+  "sentence": "We found the missing key in the pocket of the coat that nobody wanted to throw away."
+ },
+ {
+  "sentence": "The potter keeps her worst bowl on the top shelf to remind her how it started."
+ },
+ {
+  "sentence": "It takes a quiet minute to notice how many different sounds a kitchen makes."
+ },
+ {
+  "sentence": "The frogs began at dusk, and by midnight the pond was louder than the wedding."
+ },
+ {
+  "sentence": "He sharpened the pencil, straightened the paper, and then looked out of the window for an hour."
+ },
+ {
+  "sentence": "The photograph is blurred because everyone in it was laughing at the same time."
+ },
+ {
+  "sentence": "The elevator stopped between floors, and four strangers became experts on each other."
+ },
+ {
+  "sentence": "Coffee tastes better when somebody else made it and you did not have to ask."
+ },
+ {
+  "sentence": "The violinist broke a string in the first minute and played the rest without looking down."
+ },
+ {
+  "sentence": "A map of the stars is old news, since most of that light left home a long time ago."
+ },
+ {
+  "sentence": "The children built a dam out of sticks and defended it until they were called for dinner."
+ },
+ {
+  "sentence": "The chef tasted the sauce, closed her eyes, and reached for the salt one last time."
+ },
+ {
+  "sentence": "My neighbor waters the plastic flowers too, just to be fair to all of them."
+ },
+ {
+  "sentence": "The train slowed down by the lake, as if it wanted to have a look as well."
+ },
+ {
+  "sentence": "You can tell a lot about a house by the drawer where the batteries are kept."
+ },
+ {
+  "sentence": "The beekeeper moved slowly, spoke softly, and never wore his good trousers."
+ },
+ {
+  "sentence": "The new bridge saved us twenty minutes, and we spent them talking about the bridge."
+ },
+ {
+  "sentence": "A single glove lay on the fence all winter, waving at people who had lost theirs."
+ },
+ {
+  "sentence": "The scientist labelled every jar carefully, except for the one that mattered."
+ },
+ {
+  "sentence": "We took the slow road along the coast and arrived tired, sandy, and extremely happy."
+ },
+ {
+  "sentence": "The drummer lived upstairs, so the whole building learned to walk in time."
+ },
+ {
+  "sentence": "The parcel went to three wrong addresses and came back with nicer stamps than it left with."
+ },
+ {
+  "sentence": "Her bicycle had no brakes worth mentioning, but the bell could be heard for miles."
+ },
+ {
+  "sentence": "The fog lifted at nine, and there was the harbour, exactly where we had left it."
+ },
+ {
+  "sentence": "The carpenter kept every offcut, and one day all of them became a small boat."
+ },
+ {
+  "sentence": "If the door sticks, lift the handle, lean on the frame, and say something kind."
+ },
+ {
+  "sentence": "The referee dropped his whistle, and for a moment both teams simply admired the weather."
+ },
+ {
+  "sentence": "We planted the tree too close to the house, and now it looks in at breakfast."
+ },
+ {
+  "sentence": "The night porter knew every guest by the sound that their shoes made on the stairs."
+ },
+ {
+  "sentence": "He sent a postcard from every town and always arrived home before the first one."
+ },
+ {
+  "sentence": "The kite pulled so hard that she began to wonder which of them was flying."
+ },
+ {
+  "sentence": "The soup was too hot, the bread was too fresh, and nobody wanted to wait for either."
+ },
+ {
+  "sentence": "The orchestra tuned for so long that a few people in the back began to clap."
+ },
+ {
+  "sentence": "The shepherd whistled once, and the dog went around the hill to fetch the rest of the day."
+ },
+ {
+  "sentence": "There is always one drawer that will not close, and it always holds a whisk."
+ },
+ {
+  "sentence": "The snowman lasted until Thursday, and his scarf went back to its rightful owner."
+ },
+ {
+  "sentence": "The boat was called Second Opinion, and it was owned by two retired doctors."
+ },
+ {
+  "sentence": "A crow learned to open the bin, and within a week he was running a small restaurant."
+ },
+ {
+  "sentence": "The printer worked perfectly all year and then jammed on the only deadline that mattered."
+ },
+ {
+  "sentence": "They danced in the car park because the hall was closed and the radio was good."
+ },
+ {
+  "sentence": "The old map showed a road that is now a river, and a river that is now a road."
+ },
+ {
+  "sentence": "He asked for directions twice and got three different answers and a slice of cake."
+ },
+ {
+  "sentence": "The camera was cheap, the light was perfect, and the dog looked straight into the lens."
+ },
+ {
+  "sentence": "Turn left at the red barn, unless they have painted it again, and then keep going."
+ },
+ {
+  "sentence": "The candle burned for six hours, which was longer than the argument and much warmer."
+ },
+ {
+  "sentence": "She collected broken clocks and claimed that, between them, they covered most of the day."
+ },
+ {
+  "sentence": "The swimming pool was closed for the season, and the ducks took over the management."
+ },
+ {
+  "sentence": "A clean desk stays clean for about one hour, or until the post arrives."
+ },
+ {
+  "sentence": "The astronomer slept all day, worked all night, and still missed the comet by a cloud."
+ },
+ {
+  "sentence": "The hotel had a view of the sea if you stood on the chair and believed in it."
+ },
+ {
+  "sentence": "He could whistle any tune after hearing it once, which was a gift to him and nobody else."
+ },
+ {
+  "sentence": "The bakery ran out of bread at noon, so people bought flour and exchanged advice."
+ },
+ {
+  "sentence": "Our tent had three poles, two holes, and a small resident who refused to leave."
+ },
+ {
+  "sentence": "The mechanic listened to the car like a doctor and prescribed a week of rest."
+ },
+ {
+  "sentence": "The lake was so still that the ducks seemed to be landing on themselves."
+ },
+ {
+  "sentence": "Three umbrellas, one bus shelter, and a sudden friendship that lasted forty minutes."
+ },
+ {
+  "sentence": "The librarian stamped the book slowly, as if she was giving it permission to travel."
+ },
+ {
+  "sentence": "They repaired the roof in April, and naturally it did not rain again until October."
+ },
+ {
+  "sentence": "The accordion player knew two songs, but he knew them better than anyone alive."
+ },
+ {
+  "sentence": "The cook wrote the menu in chalk, and the rain ordered most of the starters."
+ },
+ {
+  "sentence": "A good neighbor returns the ladder, and a great one also returns the paint."
+ },
+ {
+  "sentence": "The sheep moved across the field like a cloud that had forgotten how to float."
+ },
+ {
+  "sentence": "The lecture was about silence, and the microphone chose that moment to squeal."
+ },
+ {
+  "sentence": "We waited for the sunrise with cold tea and pretended that it was a good idea."
+ },
+ {
+  "sentence": "The shop window was full of hats, and the hats were full of sleeping kittens."
+ },
+ {
+  "sentence": "She answered every question with another question and won the debate by accident."
+ },
+ {
+  "sentence": "The ferry was late, the gulls were on time, and the sandwiches did not survive."
+ },
+ {
+  "sentence": "He rebuilt the engine on the kitchen table and could not find the butter for a month."
+ },
+ {
+  "sentence": "The road signs disagreed with each other, so we let the oldest passenger decide."
+ },
+ {
+  "sentence": "A quick sketch can hold more of a face than an hour of careful shading."
+ },
+ {
+  "sentence": "The puddle in front of the school was deep enough to have its own reputation."
+ },
+ {
+  "sentence": "The tram bell rang twice, and a flock of tourists scattered in every direction."
+ },
+ {
+  "sentence": "The plumber fixed the leak in a minute and told stories about it for an hour."
+ },
+ {
+  "sentence": "In the attic we found a trunk, and in the trunk we found a much older trunk."
+ },
+ {
+  "sentence": "The radio picked up a station from another country that played nothing but waltzes."
+ },
+ {
+  "sentence": "Tall grass hides the old railway, but the poppies still grow in two straight lines."
+ },
+ {
+  "sentence": "The baker's cat was not allowed in the shop, and every customer knew her name."
+ },
+ {
+  "sentence": "The runner tied her shoes, checked the sky, and set off before the doubts woke up."
+ },
+ {
+  "sentence": "My first car had one working window, four opinions, and a smell of oranges."
+ },
+ {
+  "sentence": "The painter mixed the same blue all morning and finally matched it by mistake."
+ },
+ {
+  "sentence": "The theater was cold, the play was long, and the interval was the best part."
+ },
+ {
+  "sentence": "A door left open in summer is an invitation to wasps, neighbors, and good stories."
+ },
+ {
+  "sentence": "They named the boat after their mother, and both of them ran a very tight ship."
+ },
+ {
+  "sentence": "The puzzle was missing one piece, so he carved a new one and painted it badly."
+ },
+ {
+  "sentence": "The desert is loud at night if you give your ears enough time to adjust."
+ },
+ {
+  "sentence": "The weather report was wrong again, so the picnic moved under the kitchen table."
+ },
+ {
+  "sentence": "Never trust a shortcut that begins with somebody saying how well they know the area."
+ },
+ {
+  "sentence": "The apprentice swept the floor for a year and learned the whole trade by listening."
+ },
+ {
+  "sentence": "A heron stood in the shallow water and pretended to be a stick with great success."
+ },
+ {
+  "sentence": "The orchard belongs to the bees in May and to the children in September."
+ },
+ {
+  "sentence": "He saved the last chapter for a rainy day and then moved to a very dry country."
+ },
+ {
+  "sentence": "The night market sells lamps, noodles, and advice, and the advice is usually free."
+ },
+ {
+  "sentence": "The statue in the square has pointed at the wrong building for almost a century."
+ },
+ {
+  "sentence": "She kept the ticket stub, the pressed flower, and the menu, but lost the address."
+ },
+ {
+  "sentence": "The ice on the pond wrote thin white letters behind everyone who crossed it."
+ },
+ {
+  "sentence": "The moving van was full, and the piano was still looking at us from the third floor."
+ },
+ {
+  "sentence": "A little salt, a lot of butter, and no phone calls until the onions are done."
+ },
+ {
+  "sentence": "The goat ate the invitation, the envelope, and most of the guest list."
+ },
+ {
+  "sentence": "Our train crossed eleven bridges that night, and I slept through all but one."
+ },
+ {
+  "sentence": "The coach drew arrows on the board until nobody could remember which way was forward."
+ },
+ {
+  "sentence": "The wallpaper had a pattern of tiny ships, all of them sailing toward the window."
+ },
+ {
+  "sentence": "The town turned off the street lights for an hour so that everyone could look up."
+ },
+ {
+  "sentence": "He wrote the same poem every year and changed only the last word."
+ },
+ {
+  "sentence": "The kitchen timer rang, and five people ran to save five different dinners."
+ },
+ {
+  "sentence": "The canal is narrow here, so the boats pass close enough to swap newspapers."
+ },
+ {
+  "sentence": "She opened the atlas at random and booked a ticket before she could think about it."
+ },
+ {
+  "sentence": "The fire was slow to start, but nobody at the camp was in any kind of hurry."
+ },
+ {
+  "sentence": "The parrot repeated only the ends of our arguments, so it always sounded right."
+ },
+ {
+  "sentence": "The hill is steep, the seat is hard, and the view at the top forgives everything."
+ },
+ {
+  "sentence": "An empty stage is never quite silent, because the curtains breathe a little."
+ },
+ {
+  "sentence": "We ran for the last tram, caught it, and then realized that it was going the wrong way."
+ },
+ {
+  "sentence": "The tea went cold while they talked, and neither of them noticed until it was dark."
+ },
+ {
+  "sentence": "The compass, the rope, and the sandwiches were all in the other backpack."
+ },
+ {
+  "sentence": "A street musician played so well that the traffic light seemed to stay red for him."
+ },
+ {
+  "sentence": "The barber told the same joke every month, and we came back for the pause in the middle."
+ },
+ {
+  "sentence": "The roof garden has six pots of herbs and one tomato with big ambitions."
+ },
+ {
+  "sentence": "The spider rebuilt her web across the door each night, and each morning we bowed under it."
+ },
+ {
+  "sentence": "We carried the table up the stairs and learned a lot about geometry on the way."
+ },
+ {
+  "sentence": "The boy threw a stone into the well and counted much longer than he had expected."
+ },
+ {
+  "sentence": "The new teacher learned every name by Friday and every nickname by Monday."
+ },
+ {
+  "sentence": "Snow makes even the car park look as though someone had designed it with care."
+ },
+ {
+  "sentence": "The tortoise crossed the garden in an afternoon and seemed pleased with the pace."
+ },
+ {
+  "sentence": "The detective looked at the clean floor and asked who in this house owned a mop."
+ },
+ {
+  "sentence": "It was a small island with one post box, one bench, and an endless supply of wind."
+ },
+ {
+  "sentence": "The concert ended an hour ago, but people are still humming on the way to the station."
+ },
+ {
+  "sentence": "She polished the telescope, aimed it at the moon, and forgot about dinner completely."
+ },
+ {
+  "sentence": "The line was so friendly that nobody was happy when the doors finally opened."
+ },
+ {
+  "sentence": "The wheel squeaked in a steady rhythm, and the donkey walked along in time."
+ },
+ {
+  "sentence": "He fixed the fence with string, optimism, and a nail that he had been saving."
+ },
+ {
+  "sentence": "The windmill turns slowly on Sundays, or at least that is how it looks from here."
+ },
+ {
+  "sentence": "There was a note inside the guitar asking the next owner to play it louder."
+ },
+ {
+  "sentence": "The fisherman never lied about the size of the fish, only about where he found them."
+ },
+ {
+  "sentence": "The clouds came in low over the fields and took the top off the church tower."
+ },
+ {
+  "sentence": "We bought too many lemons, so the whole street drank lemonade until the end of July."
+ },
+ {
+  "sentence": "A bright red kite got stuck in the oak and stayed there like an early leaf of autumn."
+ },
+ {
+  "sentence": "The keyboard is loud, the room is dark, and the deadline is somewhere behind me."
+ },
+ {
+  "sentence": "The janitor hummed as he worked, and the empty school hummed quietly back."
+ },
+ {
+  "sentence": "They built the bookcase without the instructions, and it now holds one careful plant."
+ },
+ {
+  "sentence": "The harbour master waved at every ship, and some of the captains even waved back."
+ },
+ {
+  "sentence": "Good shoes, a full bottle of water, and an early start will solve most long walks."
+ },
+ {
+  "sentence": "The apple tree leaned over the wall, so both gardens argued about who owned the shade."
+ },
+ {
+  "sentence": "The ghost tour was canceled because the guide was afraid of the new staircase."
+ },
+ {
+  "sentence": "An honest scale is worth more to a market stall than a loud voice and a clever sign."
+ },
+ {
+  "sentence": "The last page was missing, so we sat down together and invented four better endings."
+ }
+]

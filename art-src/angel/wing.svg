@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- The left wing. The right one is this drawing mirrored. -->
+<g stroke="#1E2328" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<path d="M206 366C202 268 150 148 44 112C20 105 6 122 11 146C17 176 30 197 49 211C27 208 14 222 21 243C31 271 54 290 82 296C64 298 58 313 68 328C87 354 115 365 144 362C134 370 137 383 150 389C172 398 198 389 206 366z" fill="#fff"/>
+<path d="M49 211C82 214 108 226 128 245M82 296C107 293 128 297 146 308M144 362C158 360 169 354 178 347" fill="none" stroke-width="10"/>
+</g>
+<path d="M62 142C108 166 146 208 170 262" fill="none" stroke="#9AA5AD" stroke-width="11" stroke-linecap="round"/>
+</svg>

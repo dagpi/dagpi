@@ -1,0 +1,1127 @@
+[
+{
+"name": "png-0-1.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-1-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-1-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-1-adam7-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-2.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-2-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-2-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-2-adam7-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-4.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-4-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-4-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-4-adam7-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-8.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-8-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-8-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-8-adam7-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-16.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-16-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-16-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-0-16-adam7-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-2-8.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-2-8-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-2-8-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-2-8-adam7-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-2-16.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-2-16-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-2-16-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-2-16-adam7-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-1.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-1-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-1-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-1-adam7-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-2.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-2-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-2-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-2-adam7-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-4.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-4-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-4-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-4-adam7-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-8.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-8-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-8-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-3-8-adam7-trns.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-4-8.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-4-8-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-4-16.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-4-16-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-6-8.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-6-8-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-6-16.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-6-16-adam7.png",
+"w": 37,
+"h": 29,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-tiny-1x1.png",
+"w": 1,
+"h": 1,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-tiny-3x2.png",
+"w": 3,
+"h": 2,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-tiny-5x5.png",
+"w": 5,
+"h": 5,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "png-tiny-2x9.png",
+"w": 2,
+"h": 9,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "avatar-128.png",
+"w": 128,
+"h": 128,
+"frames": 1,
+"delays": null,
+"exact": true
+},
+{
+"name": "apng-dispose0-blend0.png",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+50,
+100,
+150,
+200,
+250
+],
+"exact": true
+},
+{
+"name": "apng-dispose0-blend1.png",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+50,
+100,
+150,
+200,
+250
+],
+"exact": true
+},
+{
+"name": "apng-dispose1-blend0.png",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+50,
+100,
+150,
+200,
+250
+],
+"exact": true
+},
+{
+"name": "apng-dispose1-blend1.png",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+50,
+100,
+150,
+200,
+250
+],
+"exact": true
+},
+{
+"name": "apng-dispose2-blend0.png",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+50,
+100,
+150,
+200,
+250
+],
+"exact": true
+},
+{
+"name": "apng-dispose2-blend1.png",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+50,
+100,
+150,
+200,
+250
+],
+"exact": true
+},
+{
+"name": "gif-dispose0-clear.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose0-solid.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose0-woven-clear.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose0-woven-solid.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose1-clear.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose1-solid.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose1-woven-clear.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose1-woven-solid.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose2-clear.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose2-solid.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose2-woven-clear.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose2-woven-solid.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose3-clear.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose3-solid.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose3-woven-clear.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-dispose3-woven-solid.gif",
+"w": 40,
+"h": 30,
+"frames": 6,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100
+],
+"exact": true
+},
+{
+"name": "gif-mixed.gif",
+"w": 40,
+"h": 30,
+"frames": 24,
+"delays": [
+100,
+100,
+20,
+50,
+110,
+100,
+100,
+20,
+50,
+110,
+100,
+100,
+20,
+50,
+110,
+100,
+100,
+20,
+50,
+110,
+100,
+100,
+20,
+50
+],
+"exact": true
+},
+{
+"name": "gif-noise.gif",
+"w": 150,
+"h": 90,
+"frames": 2,
+"delays": [
+100,
+100
+],
+"exact": true
+},
+{
+"name": "gif-1x1.gif",
+"w": 1,
+"h": 1,
+"frames": 1,
+"delays": [
+100
+],
+"exact": true
+},
+{
+"name": "avatar-128.gif",
+"w": 128,
+"h": 128,
+"frames": 12,
+"delays": [
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60,
+60
+],
+"exact": true
+},
+{
+"name": "jpeg-444.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-422.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-420.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-440.jpg",
+"w": 96,
+"h": 96,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-grey.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-cmyk.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-ycck.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-restart.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-low.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-best.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-444-prog.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-422-prog.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-420-prog.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-440-prog.jpg",
+"w": 96,
+"h": 96,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-grey-prog.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-cmyk-prog.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-ycck-prog.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-restart-prog.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-low-prog.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-best-prog.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-restart-rows.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-rgb.jpg",
+"w": 101,
+"h": 75,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-1x1.jpg",
+"w": 1,
+"h": 1,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-turn1.jpg",
+"w": 70,
+"h": 45,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-turn2.jpg",
+"w": 70,
+"h": 45,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-turn3.jpg",
+"w": 70,
+"h": 45,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-turn4.jpg",
+"w": 70,
+"h": 45,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-turn5.jpg",
+"w": 45,
+"h": 70,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-turn6.jpg",
+"w": 45,
+"h": 70,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-turn7.jpg",
+"w": 45,
+"h": 70,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "jpeg-turn8.jpg",
+"w": 45,
+"h": 70,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "avatar-256.jpg",
+"w": 256,
+"h": 256,
+"frames": 1,
+"delays": null,
+"exact": false
+},
+{
+"name": "avatar-256-prog.jpg",
+"w": 256,
+"h": 256,
+"frames": 1,
+"delays": null,
+"exact": false
+}
+]

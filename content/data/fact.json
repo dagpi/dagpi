@@ -1,0 +1,2304 @@
+[
+ {
+  "fact": "Mount Everest stands 238 m higher than K2.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q513",
+  "also": "https://www.wikidata.org/wiki/Q43512"
+ },
+ {
+  "fact": "Aconcagua stands 772 m higher than Denali.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q39739",
+  "also": "https://www.wikidata.org/wiki/Q130018"
+ },
+ {
+  "fact": "Mont Blanc stands 328 m higher than the Matterhorn.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q583",
+  "also": "https://www.wikidata.org/wiki/Q1374"
+ },
+ {
+  "fact": "Mount Fuji stands 860 m higher than Mount Olympus.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q39231",
+  "also": "https://www.wikidata.org/wiki/Q80344"
+ },
+ {
+  "fact": "Kanchenjunga stands 460 m higher than Nanga Parbat.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q82019",
+  "also": "https://www.wikidata.org/wiki/Q130736"
+ },
+ {
+  "fact": "You would have to stack 27 Eiffel Towers to get from sea level to the top of Mount Everest.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q513",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "You would have to stack 11 Eiffel Towers to get from sea level to the top of Mount Fuji.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q39231",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "You would have to stack 16 Eiffel Towers to get from sea level to the top of Mount Kenya.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q172070",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "You would have to stack 4.1 Eiffel Towers to get from sea level to the top of Ben Nevis.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q104674",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "You would have to stack 18 Eiffel Towers to get from sea level to the top of Mount Logan.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q120306",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "At 5,642 m above sea level, Mount Elbrus is 64% as high as Mount Everest.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q43105",
+  "also": "https://www.wikidata.org/wiki/Q513"
+ },
+ {
+  "fact": "At 2,228 m above sea level, Mount Kosciuszko is 25% as high as Mount Everest.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q178167",
+  "also": "https://www.wikidata.org/wiki/Q513"
+ },
+ {
+  "fact": "At 4,207 m above sea level, Mauna Kea is 48% as high as Mount Everest.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q131230",
+  "also": "https://www.wikidata.org/wiki/Q513"
+ },
+ {
+  "fact": "At 1,085 m above sea level, Table Mountain is 12% as high as Mount Everest.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q213360",
+  "also": "https://www.wikidata.org/wiki/Q513"
+ },
+ {
+  "fact": "A staircase from sea level to the summit of Chimborazo would need about 34,800 steps of 18 cm each.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q14081"
+ },
+ {
+  "fact": "A staircase from sea level to the summit of the Zugspitze would need about 16,500 steps of 18 cm each.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q3375"
+ },
+ {
+  "fact": "A staircase from sea level to the summit of Mount Vesuvius would need about 7,100 steps of 18 cm each.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q524"
+ },
+ {
+  "fact": "A staircase from sea level to the summit of Mount Kinabalu would need about 22,800 steps of 18 cm each.",
+  "topic": "mountains",
+  "source": "https://www.wikidata.org/wiki/Q60967"
+ },
+ {
+  "fact": "The Nile is about 20 times as long as the River Thames.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q3392",
+  "also": "https://www.wikidata.org/wiki/Q19686"
+ },
+ {
+  "fact": "The Danube is about 8.5 times as long as the River Thames.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q1653",
+  "also": "https://www.wikidata.org/wiki/Q19686"
+ },
+ {
+  "fact": "The Yangtze River is about 19 times as long as the River Thames.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q5413",
+  "also": "https://www.wikidata.org/wiki/Q19686"
+ },
+ {
+  "fact": "The Volga is about 11 times as long as the River Thames.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q626",
+  "also": "https://www.wikidata.org/wiki/Q19686"
+ },
+ {
+  "fact": "The Yellow River is about 16 times as long as the River Thames.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q7355",
+  "also": "https://www.wikidata.org/wiki/Q19686"
+ },
+ {
+  "fact": "The Amazon River runs for 6,400 km, enough to cover 16% of the equator.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q3783"
+ },
+ {
+  "fact": "The Congo River runs for 4,700 km, enough to cover 12% of the equator.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q3503"
+ },
+ {
+  "fact": "The Mekong River runs for 4,500 km, enough to cover 11% of the equator.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q41179"
+ },
+ {
+  "fact": "The Rhine runs for 1,233 km, enough to cover 3% of the equator.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q584"
+ },
+ {
+  "fact": "Joined end to end, the Seine and the Loire would make a river 1,783 km long.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q1471",
+  "also": "https://www.wikidata.org/wiki/Q1469"
+ },
+ {
+  "fact": "Joined end to end, the Tigris and the Euphrates would make a river 4,650 km long.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q35591",
+  "also": "https://www.wikidata.org/wiki/Q34589"
+ },
+ {
+  "fact": "Joined end to end, the Elbe and the Vistula would make a river 2,141 km long.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q1644",
+  "also": "https://www.wikidata.org/wiki/Q548"
+ },
+ {
+  "fact": "A leaf drifting at 5 km/h without a stop would need 31 days to float the whole length of the Mississippi River.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q1497"
+ },
+ {
+  "fact": "A leaf drifting at 5 km/h without a stop would need 21 days to float the whole length of the Ganges.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q5089"
+ },
+ {
+  "fact": "A leaf drifting at 5 km/h without a stop would need 35 days to float the whole length of the Niger River.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q3542"
+ },
+ {
+  "fact": "A leaf drifting at 5 km/h without a stop would need 19.4 days to float the whole length of the Colorado River.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q1265"
+ },
+ {
+  "fact": "A leaf drifting at 5 km/h without a stop would need 36 days to float the whole length of the Lena River.",
+  "topic": "rivers",
+  "source": "https://www.wikidata.org/wiki/Q46841"
+ },
+ {
+  "fact": "Lake Baikal is 1,642 m deep at its deepest point. The Eiffel Tower would vanish in it with 1,312 m of water above the tip.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q5513",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "Lake Tanganyika is 1,433 m deep at its deepest point. The Eiffel Tower would vanish in it with 1,103 m of water above the tip.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q5511",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "Lake Malawi is 704 m deep at its deepest point. The Eiffel Tower would vanish in it with 374 m of water above the tip.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q5532",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "Issyk-Kul is 668 m deep at its deepest point. The Eiffel Tower would vanish in it with 338 m of water above the tip.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q42191",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "Great Bear Lake is 446 m deep at its deepest point. The Eiffel Tower would vanish in it with 116 m of water above the tip.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q5525",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "Lake Superior is 406 m deep at its deepest point. The Eiffel Tower would vanish in it with 76 m of water above the tip.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q1066",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "Lake Balaton covers 592 km², yet it is only 12.5 m deep at its deepest.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q6383"
+ },
+ {
+  "fact": "Lake Tai covers 2,250 km², yet it is only about 2 m deep on average.",
+  "topic": "lakes",
+  "source": "https://en.wikipedia.org/wiki/Lake_Tai"
+ },
+ {
+  "fact": "Lake Trasimeno covers 128 km², yet it is only 7 m deep at its deepest.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q188487"
+ },
+ {
+  "fact": "The Caspian Sea has 1.1 times the area of Germany.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q5484",
+  "also": "https://www.wikidata.org/wiki/Q183"
+ },
+ {
+  "fact": "Lake Victoria has 1.6 times the area of Switzerland.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q5505",
+  "also": "https://www.wikidata.org/wiki/Q39"
+ },
+ {
+  "fact": "Lake Michigan has 1.9 times the area of Belgium.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q1169",
+  "also": "https://www.wikidata.org/wiki/Q31"
+ },
+ {
+  "fact": "Lake Superior has 4.1 times the area of Slovenia.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q1066",
+  "also": "https://www.wikidata.org/wiki/Q215"
+ },
+ {
+  "fact": "Lake Ladoga has 6.8 times the area of Luxembourg.",
+  "topic": "lakes",
+  "source": "https://www.wikidata.org/wiki/Q15288",
+  "also": "https://www.wikidata.org/wiki/Q32"
+ },
+ {
+  "fact": "Loch Ness is 230 m deep but covers just 56 km².",
+  "topic": "lakes",
+  "source": "https://en.wikipedia.org/wiki/Loch_Ness"
+ },
+ {
+  "fact": "New Guinea is 2.6 times the size of Italy.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q40285",
+  "also": "https://www.wikidata.org/wiki/Q38"
+ },
+ {
+  "fact": "Borneo is 2.1 times the size of Germany.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q36117",
+  "also": "https://www.wikidata.org/wiki/Q183"
+ },
+ {
+  "fact": "Sumatra is 3.6 times the size of Greece.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q3492",
+  "also": "https://www.wikidata.org/wiki/Q41"
+ },
+ {
+  "fact": "Baffin Island is 5.5 times the size of Portugal.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q81178",
+  "also": "https://www.wikidata.org/wiki/Q45"
+ },
+ {
+  "fact": "Ellesmere Island is 2.3 times the size of Austria.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q146841",
+  "also": "https://www.wikidata.org/wiki/Q40"
+ },
+ {
+  "fact": "Sakhalin is 2.4 times the size of Belgium.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q7792",
+  "also": "https://www.wikidata.org/wiki/Q31"
+ },
+ {
+  "fact": "Great Britain is more than twice the size of Hungary.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q23666",
+  "also": "https://www.wikidata.org/wiki/Q28"
+ },
+ {
+  "fact": "Vancouver Island is 1.6 times the size of Slovenia.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q170479",
+  "also": "https://www.wikidata.org/wiki/Q215"
+ },
+ {
+  "fact": "New Zealand's South Island is 2.7 times the size of Croatia.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q120755",
+  "also": "https://www.wikidata.org/wiki/Q224"
+ },
+ {
+  "fact": "Jeju Island is big enough to hold 177 copies of Capri.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q29151",
+  "also": "https://www.wikidata.org/wiki/Q173292"
+ },
+ {
+  "fact": "Easter Island is big enough to hold 46 copies of Delos.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q14452",
+  "also": "https://www.wikidata.org/wiki/Q173148"
+ },
+ {
+  "fact": "Tahiti is big enough to hold 13 copies of Santorini.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q42000",
+  "also": "https://www.wikidata.org/wiki/Q129296"
+ },
+ {
+  "fact": "Crete is big enough to hold 21 copies of the Isle of Wight.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q34374",
+  "also": "https://www.wikidata.org/wiki/Q9679"
+ },
+ {
+  "fact": "Socotra is big enough to hold 17 copies of Elba.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q82859",
+  "also": "https://www.wikidata.org/wiki/Q45328"
+ },
+ {
+  "fact": "If Sark were a perfect square, each side would be only 2.3 km long.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q3405693"
+ },
+ {
+  "fact": "If Bouvet Island were a perfect square, each side would be only 7 km long.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q23408"
+ },
+ {
+  "fact": "If Saba were a perfect square, each side would be only 3.6 km long.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q25528"
+ },
+ {
+  "fact": "If Stromboli were a perfect square, each side would be only 3.5 km long.",
+  "topic": "islands",
+  "source": "https://www.wikidata.org/wiki/Q131148"
+ },
+ {
+  "fact": "Gallium melts at 29.8 °C.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q861"
+ },
+ {
+  "fact": "Caesium melts at 28.5 °C.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q1108"
+ },
+ {
+  "fact": "Rubidium melts at 39.3 °C.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q895"
+ },
+ {
+  "fact": "Bromine melts at -7.3 °C.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q879"
+ },
+ {
+  "fact": "Bismuth stays liquid across 1,289 degrees Celsius, from 271 °C up to 1,560 °C.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q942"
+ },
+ {
+  "fact": "Sulfur stays liquid across 330 degrees Celsius, from 115 °C up to 445 °C.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q682"
+ },
+ {
+  "fact": "Platinum stays liquid across 2,059 degrees Celsius, from 1,768 °C up to 3,827 °C.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q880"
+ },
+ {
+  "fact": "Thorium stays liquid across 3,041 degrees Celsius, from 1,747 °C up to 4,788 °C.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q1115"
+ },
+ {
+  "fact": "Krypton has only 4 degrees between melting and boiling.",
+  "topic": "melting and boiling points",
+  "source": "https://en.wikipedia.org/wiki/Krypton"
+ },
+ {
+  "fact": "Xenon has only 3.8 degrees between melting and boiling.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q1106"
+ },
+ {
+  "fact": "Radon has only 9.3 degrees between melting and boiling.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q1133"
+ },
+ {
+  "fact": "Nitrogen has only 14.1 degrees between melting and boiling.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q627"
+ },
+ {
+  "fact": "Osmium needs 1,538 more degrees of heat than cobalt before it melts.",
+  "topic": "melting and boiling points",
+  "source": "https://en.wikipedia.org/wiki/Osmium",
+  "also": "https://www.wikidata.org/wiki/Q740"
+ },
+ {
+  "fact": "Niobium needs 809 more degrees of heat than titanium before it melts.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q1046",
+  "also": "https://www.wikidata.org/wiki/Q716"
+ },
+ {
+  "fact": "Rhenium needs 1,731 more degrees of heat than nickel before it melts.",
+  "topic": "melting and boiling points",
+  "source": "https://www.wikidata.org/wiki/Q737",
+  "also": "https://www.wikidata.org/wiki/Q744"
+ },
+ {
+  "fact": "Helium was identified in 1868, 30 years before neon.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q560",
+  "also": "https://www.wikidata.org/wiki/Q654"
+ },
+ {
+  "fact": "Phosphorus was identified in 1669, 105 years before chlorine.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q674",
+  "also": "https://www.wikidata.org/wiki/Q688"
+ },
+ {
+  "fact": "Nickel was identified in 1751, 38 years before uranium.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q744",
+  "also": "https://www.wikidata.org/wiki/Q1098"
+ },
+ {
+  "fact": "Platinum was identified in 1557, 246 years before rhodium.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q880",
+  "also": "https://www.wikidata.org/wiki/Q1087"
+ },
+ {
+  "fact": "Aluminium was identified in 1825, 116 years before plutonium.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q663",
+  "also": "https://www.wikidata.org/wiki/Q1102"
+ },
+ {
+  "fact": "Hydrogen was identified in 1766, 128 years before argon.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q556",
+  "also": "https://www.wikidata.org/wiki/Q696"
+ },
+ {
+  "fact": "Cobalt was identified in 1735, 56 years before titanium.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q740",
+  "also": "https://www.wikidata.org/wiki/Q716"
+ },
+ {
+  "fact": "Sodium was identified in 1807, 132 years before francium.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q658",
+  "also": "https://www.wikidata.org/wiki/Q671"
+ },
+ {
+  "fact": "Element 87, francium, was not on any chart until 1939.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q671"
+ },
+ {
+  "fact": "Element 43, technetium, was not on any chart until 1937.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q1054"
+ },
+ {
+  "fact": "Element 75, rhenium, was not on any chart until 1925.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q737"
+ },
+ {
+  "fact": "Element 72, hafnium, was not on any chart until 1922.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q1119"
+ },
+ {
+  "fact": "Element 99, einsteinium, was not on any chart until 1952.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q1892"
+ },
+ {
+  "fact": "Element 85, astatine, was not on any chart until 1940.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q999"
+ },
+ {
+  "fact": "1898 was a busy year in chemistry: neon, krypton, xenon, polonium and radium all turned up.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q654",
+  "also": "https://www.wikidata.org/wiki/Q888"
+ },
+ {
+  "fact": "1803 was a busy year in chemistry: rhodium, palladium and iridium all turned up.",
+  "topic": "element discoveries",
+  "source": "https://www.wikidata.org/wiki/Q1087",
+  "also": "https://www.wikidata.org/wiki/Q1089"
+ },
+ {
+  "fact": "A year on Mercury lasts 88 Earth days.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q308"
+ },
+ {
+  "fact": "A year on Venus lasts 225 Earth days.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q313"
+ },
+ {
+  "fact": "A year on Mars lasts 687 Earth days.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q111"
+ },
+ {
+  "fact": "Jupiter takes 11.9 Earth years to go around the Sun once.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q319",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Saturn takes 29.5 Earth years to go around the Sun once.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q193",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Uranus takes 84 Earth years to go around the Sun once.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q324",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Neptune takes 164.7 Earth years to go around the Sun once.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q332",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "You could line up 11 Earths across the face of Jupiter.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q319",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Uranus is 4 times as wide as Earth.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q324",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Mars is about 53% as wide as Earth but has only 11% of its mass.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q111",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Jupiter weighs as much as 318 Earths.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q319",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Saturn weighs as much as 95 Earths.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q193",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Venus turns once every 243 Earth days, so its spin takes longer than its whole trip around the Sun.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q313"
+ },
+ {
+  "fact": "Jupiter spins once every 9.9 hours, the kind of day that is over before you answer your mail.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q319"
+ },
+ {
+  "fact": "Someone who is 30 on Earth would have had 124 birthdays on Mercury.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q308",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Someone who is 30 on Earth would be 15 in Martian years.",
+  "topic": "planets",
+  "source": "https://www.wikidata.org/wiki/Q111",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Phobos goes around Mars once every 7.7 hours.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q7547"
+ },
+ {
+  "fact": "Deimos goes around Mars once every 30.3 hours.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q7548"
+ },
+ {
+  "fact": "Miranda goes around Uranus once every 33.9 hours.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q3352"
+ },
+ {
+  "fact": "Mimas goes around Saturn once every 22.6 hours.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q15034"
+ },
+ {
+  "fact": "Naiad goes around Neptune once every 7.1 hours.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q16062"
+ },
+ {
+  "fact": "One lap of Saturn takes the moon Titan 16 days.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q2565"
+ },
+ {
+  "fact": "One lap of Jupiter takes the moon Callisto 17 days.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q3134"
+ },
+ {
+  "fact": "One lap of Saturn takes the moon Iapetus 79 days.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q17958"
+ },
+ {
+  "fact": "One lap of Neptune takes the moon Nereid 360 days.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q16076"
+ },
+ {
+  "fact": "Ganymede, a moon of Jupiter, is 382 km wider than the planet Mercury.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q3169",
+  "also": "https://www.wikidata.org/wiki/Q308"
+ },
+ {
+  "fact": "Titan, a moon of Saturn, is 268 km wider than the planet Mercury.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q2565",
+  "also": "https://www.wikidata.org/wiki/Q308"
+ },
+ {
+  "fact": "Europa is 6.2 times as wide as Enceladus.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q3143",
+  "also": "https://www.wikidata.org/wiki/Q3303"
+ },
+ {
+  "fact": "Io is 9.2 times as wide as Mimas.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q3123",
+  "also": "https://www.wikidata.org/wiki/Q15034"
+ },
+ {
+  "fact": "Triton is 122 times as wide as Phobos.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q3359",
+  "also": "https://www.wikidata.org/wiki/Q7547"
+ },
+ {
+  "fact": "Astronomers spotted Titan in 1655 and Triton only in 1846.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q2565",
+  "also": "https://www.wikidata.org/wiki/Q3359"
+ },
+ {
+  "fact": "Astronomers spotted Titania in 1787 and Miranda only in 1948.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q3322",
+  "also": "https://www.wikidata.org/wiki/Q3352"
+ },
+ {
+  "fact": "Astronomers spotted Rhea in 1672 and Phoebe only in 1898.",
+  "topic": "moons",
+  "source": "https://www.wikidata.org/wiki/Q15050",
+  "also": "https://www.wikidata.org/wiki/Q17975"
+ },
+ {
+  "fact": "The dwarf planet Ceres needs 4.6 years for one trip around the Sun.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q596",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "The asteroid Vesta needs 3.6 years for one trip around the Sun.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q3030",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "The asteroid Psyche needs 5 years for one trip around the Sun.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q107517",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "The asteroid Eros needs 1.8 years for one trip around the Sun.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q16711",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "The asteroid Achilles needs 11.9 years for one trip around the Sun.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q155704",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Since it was found in 1802, the asteroid Pallas has completed about 48 orbits.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q3002",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Since it was found in 1804, the asteroid Juno has completed about 50 orbits.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q3009",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Since it was found in 1849, the asteroid Hygiea has completed about 31 orbits.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q2640",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "Since it was found in 1884, the asteroid Ida has completed about 29 orbits.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q149012",
+  "also": "https://www.wikidata.org/wiki/Q2"
+ },
+ {
+  "fact": "There is an asteroid named Wikipedia. It was found in 2008 and orbits the Sun every 3.7 years.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q3913001"
+ },
+ {
+  "fact": "After Vesta was found in 1807, it took 38 years before the next asteroid, Astraea, was noticed.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q3030",
+  "also": "https://www.wikidata.org/wiki/Q105328"
+ },
+ {
+  "fact": "In 1852 alone, astronomers added Psyche, Thetis, Melpomene, Fortuna and Massalia to the list of known asteroids.",
+  "topic": "asteroids",
+  "source": "https://www.wikidata.org/wiki/Q107517",
+  "also": "https://www.wikidata.org/wiki/Q142553"
+ },
+ {
+  "fact": "The Burj Khalifa is 1.3 times as tall as the Tokyo Skytree.",
+  "topic": "towers",
+  "source": "https://www.wikidata.org/wiki/Q12495",
+  "also": "https://www.wikidata.org/wiki/Q57965"
+ },
+ {
+  "fact": "The Burj Khalifa is 1.5 times as tall as One World Trade Center.",
+  "topic": "towers",
+  "source": "https://www.wikidata.org/wiki/Q12495",
+  "also": "https://www.wikidata.org/wiki/Q11245"
+ },
+ {
+  "fact": "The Burj Khalifa is 2.7 times as tall as the Shard.",
+  "topic": "towers",
+  "source": "https://www.wikidata.org/wiki/Q12495",
+  "also": "https://www.wikidata.org/wiki/Q18536"
+ },
+ {
+  "fact": "The Burj Khalifa is 4.5 times as tall as the Space Needle.",
+  "topic": "towers",
+  "source": "https://www.wikidata.org/wiki/Q12495",
+  "also": "https://www.wikidata.org/wiki/Q5317"
+ },
+ {
+  "fact": "The Galata Tower was already 540 years old when the Eiffel Tower opened.",
+  "topic": "towers",
+  "source": "https://www.wikidata.org/wiki/Q91274",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "The Charminar was already 367 years old when the Tokyo Tower opened.",
+  "topic": "towers",
+  "source": "https://www.wikidata.org/wiki/Q1771696",
+  "also": "https://www.wikidata.org/wiki/Q183536"
+ },
+ {
+  "fact": "Dropping a ball from the top of the Burj Khalifa would give it 13 seconds of fall if there were no air.",
+  "topic": "towers",
+  "source": "https://www.wikidata.org/wiki/Q12495"
+ },
+ {
+  "fact": "The Ostankino Tower in Moscow opened in 1967 and, at 540 m, is still 210 m taller than the Eiffel Tower.",
+  "topic": "towers",
+  "source": "https://www.wikidata.org/wiki/Q181324",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "Taipei 101 and the Shanghai World Financial Center have the same number of floors, 101, but Taipei 101 is 16 m taller.",
+  "topic": "towers",
+  "source": "https://www.wikidata.org/wiki/Q83101",
+  "also": "https://www.wikidata.org/wiki/Q80852"
+ },
+ {
+  "fact": "At a walking pace of 5 km/h, crossing the 2,737 m of the Golden Gate Bridge would take about 33 minutes.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q44440"
+ },
+ {
+  "fact": "At a walking pace of 5 km/h, crossing the 1,825 m of the Brooklyn Bridge would take about 22 minutes.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q125006"
+ },
+ {
+  "fact": "At a walking pace of 5 km/h, crossing the 516 m of the Charles Bridge would take about 6 minutes.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q204871"
+ },
+ {
+  "fact": "At a walking pace of 5 km/h, crossing the 7,845 m of the Øresund Bridge would take about 94 minutes.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q297871"
+ },
+ {
+  "fact": "At a walking pace of 5 km/h, crossing the 12,900 m of the Confederation Bridge would take about 155 minutes.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q865076"
+ },
+ {
+  "fact": "The Lake Pontchartrain Causeway is as long as 14 copies of the Golden Gate Bridge in a row.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q1132510",
+  "also": "https://www.wikidata.org/wiki/Q44440"
+ },
+ {
+  "fact": "The Hangzhou Bay Bridge is as long as 146 copies of the Tower Bridge in a row.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q326249",
+  "also": "https://www.wikidata.org/wiki/Q83125"
+ },
+ {
+  "fact": "The Vasco da Gama Bridge is as long as 7 copies of the Brooklyn Bridge in a row.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q233737",
+  "also": "https://www.wikidata.org/wiki/Q125006"
+ },
+ {
+  "fact": "The Akashi Kaikyō Bridge is as long as 16 copies of the Pont Neuf in a row.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q184213",
+  "also": "https://www.wikidata.org/wiki/Q335277"
+ },
+ {
+  "fact": "The Charles Bridge is 481 years older than the Brooklyn Bridge.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q204871",
+  "also": "https://www.wikidata.org/wiki/Q125006"
+ },
+ {
+  "fact": "The Rialto Bridge is 303 years older than the Tower Bridge.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q52505",
+  "also": "https://www.wikidata.org/wiki/Q83125"
+ },
+ {
+  "fact": "The Iron Bridge is 156 years older than the Golden Gate Bridge.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q99200",
+  "also": "https://www.wikidata.org/wiki/Q44440"
+ },
+ {
+  "fact": "The Millau Viaduct opened in 2004 and is 2.5 km long.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q99236"
+ },
+ {
+  "fact": "The Humber Bridge opened in 1981 and is 2.2 km long.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q1141014"
+ },
+ {
+  "fact": "The Russky Bridge opened in 2012 and is 3.1 km long.",
+  "topic": "bridges",
+  "source": "https://www.wikidata.org/wiki/Q209710"
+ },
+ {
+  "fact": "Walking through the Channel Tunnel from end to end would take about 10 hours at 5 km/h. Please take the train instead.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q10257"
+ },
+ {
+  "fact": "Walking through the Seikan Tunnel from end to end would take about 11 hours at 5 km/h. Please take the train instead.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q99250"
+ },
+ {
+  "fact": "Walking through the Lærdal Tunnel from end to end would take about 5 hours at 5 km/h. Please take the car instead.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q303563"
+ },
+ {
+  "fact": "Walking through the Lötschberg Base Tunnel from end to end would take about 7 hours at 5 km/h. Please take the train instead.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q660310"
+ },
+ {
+  "fact": "The Simplon Tunnel opened in 1906 and runs for 19.8 km.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q599515"
+ },
+ {
+  "fact": "The Mont Blanc Tunnel opened in 1965 and runs for 11.6 km.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q323310"
+ },
+ {
+  "fact": "The Arlberg Railway Tunnel opened in 1884 and runs for 10.6 km.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q674802"
+ },
+ {
+  "fact": "The Hsuehshan Tunnel opened in 2006 and runs for 12.9 km.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q309891"
+ },
+ {
+  "fact": "The Seikan Tunnel beats the Channel Tunnel by 3.4 km.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q99250",
+  "also": "https://www.wikidata.org/wiki/Q10257"
+ },
+ {
+  "fact": "The Lærdal Tunnel beats the Ryfylke Tunnel by 10.1 km.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q303563",
+  "also": "https://www.wikidata.org/wiki/Q20751227"
+ },
+ {
+  "fact": "The Vereina Tunnel beats the Lötschberg Tunnel by 4.4 km.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q668000",
+  "also": "https://www.wikidata.org/wiki/Q672167"
+ },
+ {
+  "fact": "Stand the Fréjus Rail Tunnel on its end and it would be 2.8 times as high as Mont Blanc.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q537800",
+  "also": "https://www.wikidata.org/wiki/Q583"
+ },
+ {
+  "fact": "Stand the Gotthard Tunnel on its end and it would be 3.1 times as high as Mont Blanc.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q688618",
+  "also": "https://www.wikidata.org/wiki/Q583"
+ },
+ {
+  "fact": "Stand the Channel Tunnel on its end and it would be 10 times as high as Mont Blanc.",
+  "topic": "tunnels",
+  "source": "https://www.wikidata.org/wiki/Q10257",
+  "also": "https://www.wikidata.org/wiki/Q583"
+ },
+ {
+  "fact": "The Nurek Dam is 300 m high, 10 times the height of Christ the Redeemer in Rio.",
+  "topic": "dams",
+  "source": "https://www.wikidata.org/wiki/Q913334",
+  "also": "https://www.wikidata.org/wiki/Q79961"
+ },
+ {
+  "fact": "The Oroville Dam is 235 m high, 7.8 times the height of Christ the Redeemer in Rio.",
+  "topic": "dams",
+  "source": "https://www.wikidata.org/wiki/Q1425594",
+  "also": "https://www.wikidata.org/wiki/Q79961"
+ },
+ {
+  "fact": "The Atatürk Dam is 169 m high, 5.6 times the height of Christ the Redeemer in Rio.",
+  "topic": "dams",
+  "source": "https://www.wikidata.org/wiki/Q753776",
+  "also": "https://www.wikidata.org/wiki/Q79961"
+ },
+ {
+  "fact": "The Katse Dam is 185 m high, 6.1 times the height of Christ the Redeemer in Rio.",
+  "topic": "dams",
+  "source": "https://www.wikidata.org/wiki/Q1433794",
+  "also": "https://www.wikidata.org/wiki/Q79961"
+ },
+ {
+  "fact": "The Nurek Dam rises 237 m higher than the Vaal Dam.",
+  "topic": "dams",
+  "source": "https://www.wikidata.org/wiki/Q913334",
+  "also": "https://www.wikidata.org/wiki/Q978936"
+ },
+ {
+  "fact": "The Mangla Dam rises 87 m higher than the Euphrates Dam.",
+  "topic": "dams",
+  "source": "https://www.wikidata.org/wiki/Q1286541",
+  "also": "https://www.wikidata.org/wiki/Q372823"
+ },
+ {
+  "fact": "The Srisailam Dam rises 69 m higher than the Fort Peck Dam.",
+  "topic": "dams",
+  "source": "https://www.wikidata.org/wiki/Q1552235",
+  "also": "https://www.wikidata.org/wiki/Q1426242"
+ },
+ {
+  "fact": "The Oroville Dam rises 147 m higher than the Gariep Dam.",
+  "topic": "dams",
+  "source": "https://www.wikidata.org/wiki/Q1425594",
+  "also": "https://www.wikidata.org/wiki/Q1494266"
+ },
+ {
+  "fact": "Python first appeared in 1991, 4 years before Java.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q28865",
+  "also": "https://www.wikidata.org/wiki/Q251"
+ },
+ {
+  "fact": "C first appeared in 1972, 13 years before C++.",
+  "topic": "programming languages",
+  "source": "https://en.wikipedia.org/wiki/C%2B%2B",
+  "also": "https://www.wikidata.org/wiki/Q2407"
+ },
+ {
+  "fact": "COBOL first appeared in 1959, 36 years before JavaScript.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q131140",
+  "also": "https://www.wikidata.org/wiki/Q2005"
+ },
+ {
+  "fact": "Perl first appeared in 1987, 8 years before Ruby.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q42478",
+  "also": "https://www.wikidata.org/wiki/Q161053"
+ },
+ {
+  "fact": "PHP first appeared in 1995, 14 years before Go.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q59",
+  "also": "https://www.wikidata.org/wiki/Q37227"
+ },
+ {
+  "fact": "Lua first appeared in 1993, 18 years before Kotlin.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q207316",
+  "also": "https://www.wikidata.org/wiki/Q3816639"
+ },
+ {
+  "fact": "Erlang first appeared in 1986, 4 years before Haskell.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q334879",
+  "also": "https://www.wikidata.org/wiki/Q34010"
+ },
+ {
+  "fact": "Objective-C first appeared in 1984, 30 years before Swift.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q188531",
+  "also": "https://www.wikidata.org/wiki/Q17118377"
+ },
+ {
+  "fact": "The programming language Fortran dates from 1957. The World Wide Web came 32 years later.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q83303",
+  "also": "https://www.wikidata.org/wiki/Q466"
+ },
+ {
+  "fact": "The programming language Forth dates from 1970. The World Wide Web came 19 years later.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q275472",
+  "also": "https://www.wikidata.org/wiki/Q466"
+ },
+ {
+  "fact": "The programming language Simula dates from 1962. The World Wide Web came 27 years later.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q212569",
+  "also": "https://www.wikidata.org/wiki/Q466"
+ },
+ {
+  "fact": "The programming language Logo dates from 1967. The World Wide Web came 22 years later.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q201436",
+  "also": "https://www.wikidata.org/wiki/Q466"
+ },
+ {
+  "fact": "The programming language B dates from 1969. The World Wide Web came 20 years later.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q797302",
+  "also": "https://www.wikidata.org/wiki/Q466"
+ },
+ {
+  "fact": "PHP, JavaScript, Java and Ruby all appeared in the same year: 1995.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q59",
+  "also": "https://www.wikidata.org/wiki/Q2005"
+ },
+ {
+  "fact": "C, Prolog and Smalltalk are the same age. All three date from 1972.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q15777",
+  "also": "https://www.wikidata.org/wiki/Q163468"
+ },
+ {
+  "fact": "SQL is 40 years older than Swift, and people still argue about how to say it.",
+  "topic": "programming languages",
+  "source": "https://www.wikidata.org/wiki/Q47607",
+  "also": "https://www.wikidata.org/wiki/Q17118377"
+ },
+ {
+  "fact": "The University of Oxford was 540 years old when Harvard University was founded.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q34433",
+  "also": "https://www.wikidata.org/wiki/Q13371"
+ },
+ {
+  "fact": "The University of Bologna was 613 years old when Yale University was founded.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q131262",
+  "also": "https://www.wikidata.org/wiki/Q49112"
+ },
+ {
+  "fact": "Charles University was 398 years old when Princeton University was founded.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q31519",
+  "also": "https://www.wikidata.org/wiki/Q21578"
+ },
+ {
+  "fact": "The University of Vienna was 520 years old when Stanford University was founded.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q165980",
+  "also": "https://www.wikidata.org/wiki/Q41506"
+ },
+ {
+  "fact": "Leiden University was 290 years old when Cornell University was founded.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q156598",
+  "also": "https://www.wikidata.org/wiki/Q49115"
+ },
+ {
+  "fact": "Peking University was 121 years old when Paris-Saclay University was founded.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q16952",
+  "also": "https://www.wikidata.org/wiki/Q109409389"
+ },
+ {
+  "fact": "The University of Oxford is 895 years older than the first version of Python.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q34433",
+  "also": "https://www.wikidata.org/wiki/Q28865"
+ },
+ {
+  "fact": "Harvard University is 253 years older than the Eiffel Tower.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q13371",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "The University of Edinburgh is 280 years older than the London Underground.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q160302",
+  "also": "https://www.wikidata.org/wiki/Q20075"
+ },
+ {
+  "fact": "The University of Tübingen is 460 years older than the Golden Gate Bridge.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q153978",
+  "also": "https://www.wikidata.org/wiki/Q44440"
+ },
+ {
+  "fact": "Yale University is 203 years older than the New York City Subway.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q49112",
+  "also": "https://www.wikidata.org/wiki/Q7733"
+ },
+ {
+  "fact": "Teaching at the University of Göttingen began 55 years before anyone had identified uranium.",
+  "topic": "universities",
+  "source": "https://www.wikidata.org/wiki/Q152838",
+  "also": "https://www.wikidata.org/wiki/Q1098"
+ },
+ {
+  "fact": "The London Underground opened 37 years before the Paris Métro.",
+  "topic": "metros",
+  "source": "https://www.wikidata.org/wiki/Q20075",
+  "also": "https://www.wikidata.org/wiki/Q50716"
+ },
+ {
+  "fact": "The Budapest Metro opened 6 years before the Berlin U-Bahn.",
+  "topic": "metros",
+  "source": "https://www.wikidata.org/wiki/Q211044",
+  "also": "https://www.wikidata.org/wiki/Q68646"
+ },
+ {
+  "fact": "The Glasgow Subway opened 8 years before the New York City Subway.",
+  "topic": "metros",
+  "source": "https://www.wikidata.org/wiki/Q506290",
+  "also": "https://www.wikidata.org/wiki/Q7733"
+ },
+ {
+  "fact": "The Buenos Aires Underground opened 22 years before the Moscow Metro.",
+  "topic": "metros",
+  "source": "https://www.wikidata.org/wiki/Q497044",
+  "also": "https://www.wikidata.org/wiki/Q5499"
+ },
+ {
+  "fact": "The Madrid Metro opened 5 years before the Barcelona Metro.",
+  "topic": "metros",
+  "source": "https://www.wikidata.org/wiki/Q191987",
+  "also": "https://www.wikidata.org/wiki/Q237189"
+ },
+ {
+  "fact": "The Stockholm Metro opened 16 years before the Oslo Metro.",
+  "topic": "metros",
+  "source": "https://www.wikidata.org/wiki/Q272926",
+  "also": "https://www.wikidata.org/wiki/Q24492"
+ },
+ {
+  "fact": "The Prague Metro opened 21 years before the Warsaw Metro.",
+  "topic": "metros",
+  "source": "https://www.wikidata.org/wiki/Q190271",
+  "also": "https://www.wikidata.org/wiki/Q320028"
+ },
+ {
+  "fact": "The whole Almaty Metro is about 13.4 km long, so you could walk its full length in roughly 2.7 hours.",
+  "topic": "metros",
+  "source": "https://www.wikidata.org/wiki/Q484433"
+ },
+ {
+  "fact": "The whole Yerevan Metro is about 12.1 km long, so you could walk its full length in roughly 2.4 hours.",
+  "topic": "metros",
+  "source": "https://www.wikidata.org/wiki/Q320337"
+ },
+ {
+  "fact": "The whole Glasgow Subway is about 10.5 km long, so you could walk its full length in roughly 2.1 hours.",
+  "topic": "metros",
+  "source": "https://www.wikidata.org/wiki/Q506290"
+ },
+ {
+  "fact": "The whole Dnipro Metro is about 7.1 km long, so you could walk its full length in roughly 1.4 hours.",
+  "topic": "metros",
+  "source": "https://www.wikidata.org/wiki/Q219374"
+ },
+ {
+  "fact": "The main mirror of the James Webb Space Telescope is 6.5 m wide. Hubble's is 2.4 m.",
+  "topic": "telescopes",
+  "source": "https://www.wikidata.org/wiki/Q186447",
+  "also": "https://www.wikidata.org/wiki/Q2513"
+ },
+ {
+  "fact": "The FAST radio dish in China is 500 m across, 6.6 times as wide as the Lovell Telescope.",
+  "topic": "telescopes",
+  "source": "https://www.wikidata.org/wiki/Q1827255",
+  "also": "https://www.wikidata.org/wiki/Q555130"
+ },
+ {
+  "fact": "The FAST radio dish in China is 500 m across, 5 times as wide as the Green Bank Telescope.",
+  "topic": "telescopes",
+  "source": "https://www.wikidata.org/wiki/Q1827255",
+  "also": "https://www.wikidata.org/wiki/Q1544579"
+ },
+ {
+  "fact": "The Subaru Telescope on the ground has a mirror 8.2 m wide, 3.4 times as wide as the one inside Hubble.",
+  "topic": "telescopes",
+  "source": "https://www.wikidata.org/wiki/Q841079",
+  "also": "https://www.wikidata.org/wiki/Q2513"
+ },
+ {
+  "fact": "The Hale Telescope on the ground has a mirror 5.1 m wide, 2.1 times as wide as the one inside Hubble.",
+  "topic": "telescopes",
+  "source": "https://www.wikidata.org/wiki/Q2471197",
+  "also": "https://www.wikidata.org/wiki/Q2513"
+ },
+ {
+  "fact": "The Anglo-Australian Telescope on the ground has a mirror 3.9 m wide, 1.6 times as wide as the one inside Hubble.",
+  "topic": "telescopes",
+  "source": "https://www.wikidata.org/wiki/Q2632045",
+  "also": "https://www.wikidata.org/wiki/Q2513"
+ },
+ {
+  "fact": "The Large Binocular Telescope on the ground has mirrors 8.4 m wide, 3.5 times as wide as the one inside Hubble.",
+  "topic": "telescopes",
+  "source": "https://www.wikidata.org/wiki/Q845304",
+  "also": "https://www.wikidata.org/wiki/Q2513"
+ },
+ {
+  "fact": "The RATAN-600 radio telescope in Russia is 576 m across, 76 m wider than the FAST dish in China.",
+  "topic": "telescopes",
+  "source": "https://www.wikidata.org/wiki/Q1590725",
+  "also": "https://www.wikidata.org/wiki/Q1827255"
+ },
+ {
+  "fact": "The Effelsberg radio telescope in Germany is 100 m across, 24 m wider than the Lovell Telescope in England.",
+  "topic": "telescopes",
+  "source": "https://www.wikidata.org/wiki/Q705139",
+  "also": "https://www.wikidata.org/wiki/Q555130"
+ },
+ {
+  "fact": "Amsterdam Schiphol Airport sits about 3 m below sea level.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q9694"
+ },
+ {
+  "fact": "Madrid-Barajas Airport lies 554 m higher above the sea than Brussels Airport.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q166276",
+  "also": "https://www.wikidata.org/wiki/Q28934"
+ },
+ {
+  "fact": "Munich Airport lies 343 m higher above the sea than Frankfurt Airport.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q131402",
+  "also": "https://www.wikidata.org/wiki/Q46033"
+ },
+ {
+  "fact": "Zurich Airport lies 427 m higher above the sea than Copenhagen Airport.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q15114",
+  "also": "https://www.wikidata.org/wiki/Q206277"
+ },
+ {
+  "fact": "Václav Havel Airport Prague lies 266 m higher above the sea than Warsaw Chopin Airport.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q99172",
+  "also": "https://www.wikidata.org/wiki/Q465071"
+ },
+ {
+  "fact": "O'Hare International Airport lies 198 m higher above the sea than LaGuardia Airport.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q213717",
+  "also": "https://www.wikidata.org/wiki/Q319654"
+ },
+ {
+  "fact": "The runways of Suvarnabhumi Airport are only about 1.5 m above sea level.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q194316"
+ },
+ {
+  "fact": "The runways of San Francisco International Airport are only about 4 m above sea level.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q8688"
+ },
+ {
+  "fact": "The runways of Singapore Changi Airport are only about 6.7 m above sea level.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q32159"
+ },
+ {
+  "fact": "The runways of Sydney Airport are only about 6.4 m above sea level.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q17581"
+ },
+ {
+  "fact": "The runways of Kansai International Airport are only about 5 m above sea level.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q193682"
+ },
+ {
+  "fact": "A plane parked at Indira Gandhi International Airport is already 237 m up, before it even starts its engines.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q821275"
+ },
+ {
+  "fact": "A plane parked at Hartsfield-Jackson Atlanta International Airport is already 313 m up, before it even starts its engines.",
+  "topic": "airports",
+  "source": "https://www.wikidata.org/wiki/Q214861"
+ },
+ {
+  "fact": "Tugela Falls in South Africa and Angel Falls in Venezuela are only 4 m apart in height, 983 m against 979 m.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q223649",
+  "also": "https://www.wikidata.org/wiki/Q80299"
+ },
+ {
+  "fact": "Angel Falls drop 19 times as far as Niagara Falls.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q80299",
+  "also": "https://www.wikidata.org/wiki/Q34221"
+ },
+ {
+  "fact": "Yosemite Falls drop 32 times as far as Rhine Falls.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q491677",
+  "also": "https://www.wikidata.org/wiki/Q214924"
+ },
+ {
+  "fact": "Victoria Falls drop 9 times as far as the Icelandic waterfall Goðafoss.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q43278",
+  "also": "https://www.wikidata.org/wiki/Q1137629"
+ },
+ {
+  "fact": "Kaieteur Falls drop 4.9 times as far as Niagara Falls.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q38120",
+  "also": "https://www.wikidata.org/wiki/Q34221"
+ },
+ {
+  "fact": "Krimml Waterfalls drop 12 times as far as the Icelandic waterfall Gullfoss.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q639731",
+  "also": "https://www.wikidata.org/wiki/Q38519"
+ },
+ {
+  "fact": "Water going over Jog Falls in India drops 253 m.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q672241"
+ },
+ {
+  "fact": "Water going over Dudhsagar Falls in India drops 310 m.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q37545"
+ },
+ {
+  "fact": "Water going over Vinnufossen in Norway drops 845 m.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q3361971"
+ },
+ {
+  "fact": "Water going over Skógafoss in Iceland drops 62 m.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q1130718"
+ },
+ {
+  "fact": "Water going over Kegon Falls in Japan drops 97 m.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q37580"
+ },
+ {
+  "fact": "Water going over Iguazu Falls in Brazil and Argentina drops 82 m.",
+  "topic": "waterfalls",
+  "source": "https://www.wikidata.org/wiki/Q36332"
+ },
+ {
+  "fact": "The Jeddah Light is 131 m tall, 12 times the height of Les Eclaireurs Lighthouse in Argentina.",
+  "topic": "lighthouses",
+  "source": "https://www.wikidata.org/wiki/Q1151131",
+  "also": "https://www.wikidata.org/wiki/Q3378140"
+ },
+ {
+  "fact": "The Lighthouse of Genoa is 76 m tall, 6.9 times the height of Les Eclaireurs Lighthouse in Argentina.",
+  "topic": "lighthouses",
+  "source": "https://www.wikidata.org/wiki/Q776666",
+  "also": "https://www.wikidata.org/wiki/Q3378140"
+ },
+ {
+  "fact": "The Cordouan Lighthouse is 68 m tall, 6.1 times the height of Les Eclaireurs Lighthouse in Argentina.",
+  "topic": "lighthouses",
+  "source": "https://www.wikidata.org/wiki/Q199234",
+  "also": "https://www.wikidata.org/wiki/Q3378140"
+ },
+ {
+  "fact": "The Bell Rock Lighthouse is 36 m tall, 3.3 times the height of Les Eclaireurs Lighthouse in Argentina.",
+  "topic": "lighthouses",
+  "source": "https://www.wikidata.org/wiki/Q2305375",
+  "also": "https://www.wikidata.org/wiki/Q3378140"
+ },
+ {
+  "fact": "The Kõpu Lighthouse dates from 1531, which makes it 358 years older than the Eiffel Tower.",
+  "topic": "lighthouses",
+  "source": "https://www.wikidata.org/wiki/Q1795607",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "The Lighthouse of Genoa dates from 1543, which makes it 346 years older than the Eiffel Tower.",
+  "topic": "lighthouses",
+  "source": "https://www.wikidata.org/wiki/Q776666",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "The Cordouan Lighthouse dates from 1611, which makes it 278 years older than the Eiffel Tower.",
+  "topic": "lighthouses",
+  "source": "https://en.wikipedia.org/wiki/Cordouan_Lighthouse",
+  "also": "https://www.wikidata.org/wiki/Q243"
+ },
+ {
+  "fact": "Thridrangaviti Lighthouse in Iceland is only 4 m tall, shorter than many living rooms are long.",
+  "topic": "lighthouses",
+  "source": "https://www.wikidata.org/wiki/Q28375893"
+ },
+ {
+  "fact": "Schönbrunn Zoo opened in 1752, 76 years before London Zoo.",
+  "topic": "zoos and libraries",
+  "source": "https://www.wikidata.org/wiki/Q752283",
+  "also": "https://www.wikidata.org/wiki/Q270263"
+ },
+ {
+  "fact": "Berlin Zoo opened in 1844, 55 years before Bronx Zoo.",
+  "topic": "zoos and libraries",
+  "source": "https://www.wikidata.org/wiki/Q154828",
+  "also": "https://www.wikidata.org/wiki/Q739792"
+ },
+ {
+  "fact": "Moscow Zoo opened in 1864, 52 years before San Diego Zoo.",
+  "topic": "zoos and libraries",
+  "source": "https://www.wikidata.org/wiki/Q613676",
+  "also": "https://www.wikidata.org/wiki/Q818395"
+ },
+ {
+  "fact": "Ueno Zoo opened in 1882, 91 years before Singapore Zoo.",
+  "topic": "zoos and libraries",
+  "source": "https://www.wikidata.org/wiki/Q162722",
+  "also": "https://www.wikidata.org/wiki/Q2709506"
+ },
+ {
+  "fact": "Barcelona Zoo opened in 1892, 24 years before Taronga Zoo.",
+  "topic": "zoos and libraries",
+  "source": "https://www.wikidata.org/wiki/Q220013",
+  "also": "https://www.wikidata.org/wiki/Q1064813"
+ },
+ {
+  "fact": "Reading one item from the British Library every minute, day and night, would take about 323 years.",
+  "topic": "zoos and libraries",
+  "source": "https://www.wikidata.org/wiki/Q23308"
+ },
+ {
+  "fact": "The Library of Congress holds about 172 million items, roughly 41 times as many as the National Library of Latvia.",
+  "topic": "zoos and libraries",
+  "source": "https://www.wikidata.org/wiki/Q131454",
+  "also": "https://www.wikidata.org/wiki/Q1133733"
+ },
+ {
+  "fact": "The Library of Ashurbanipal in ancient Mesopotamia kept some 30,000 clay tablets and fragments.",
+  "topic": "zoos and libraries",
+  "source": "https://www.wikidata.org/wiki/Q856544"
+ },
+ {
+  "fact": "The first human spaceflight, Vostok 1, lasted 108 minutes. Plenty of films run longer.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q182524"
+ },
+ {
+  "fact": "Apollo 11 was away for 8 days and 3 hours from launch to splashdown.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q43653"
+ },
+ {
+  "fact": "Apollo 13 was away for 5 days and 23 hours from launch to splashdown.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q182252"
+ },
+ {
+  "fact": "Apollo 17 was away for 12 days and 14 hours from launch to splashdown.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q180971"
+ },
+ {
+  "fact": "Apollo 8 was away for 6 days and 3 hours from launch to splashdown.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q184201"
+ },
+ {
+  "fact": "Artemis II was away for 9 days and 2 hours from launch to splashdown.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q16947045"
+ },
+ {
+  "fact": "Mariner 1 flew for just 293 seconds before the mission ended.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q213499"
+ },
+ {
+  "fact": "The first Space Shuttle flight, STS-1, took 54 hours. The last one, STS-135, took 306 hours.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q217543",
+  "also": "https://www.wikidata.org/wiki/Q309080"
+ },
+ {
+  "fact": "Vostok 6 spent 71 hours in space in 1963, 39 times as long as Vostok 1.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q269668",
+  "also": "https://www.wikidata.org/wiki/Q182524"
+ },
+ {
+  "fact": "Gemini 8 was cut short after 10.7 hours in space.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q617651"
+ },
+ {
+  "fact": "Venera 7 left Earth in 1970 and landed 120 days later on Venus.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q152800"
+ },
+ {
+  "fact": "Hayabusa2 left Earth in 2014 and landed 2,194 days later back on Earth.",
+  "topic": "spaceflight",
+  "source": "https://www.wikidata.org/wiki/Q2113134"
+ },
+ {
+  "fact": "Australia has about 3.6 people for every square kilometer.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q408"
+ },
+ {
+  "fact": "Iceland has about 3.5 people for every square kilometer.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q189"
+ },
+ {
+  "fact": "Bangladesh has about 1,162 people for every square kilometer.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q902"
+ },
+ {
+  "fact": "Canada has about 3.7 people for every square kilometer.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q16"
+ },
+ {
+  "fact": "South Korea has about 513 people for every square kilometer.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q884"
+ },
+ {
+  "fact": "Kazakhstan has about 7.4 people for every square kilometer.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q232"
+ },
+ {
+  "fact": "Singapore has about 8,158 people for every square kilometer.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q334"
+ },
+ {
+  "fact": "Bolivia has about 11 people for every square kilometer.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q750"
+ },
+ {
+  "fact": "Portugal would fit into Australia 83 times.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q408",
+  "also": "https://www.wikidata.org/wiki/Q45"
+ },
+ {
+  "fact": "Spain would fit into Brazil 16 times.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q155",
+  "also": "https://www.wikidata.org/wiki/Q29"
+ },
+ {
+  "fact": "Greece would fit into Algeria 18 times.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q262",
+  "also": "https://www.wikidata.org/wiki/Q41"
+ },
+ {
+  "fact": "Switzerland would fit into Japan 9 times.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q17",
+  "also": "https://www.wikidata.org/wiki/Q39"
+ },
+ {
+  "fact": "Italy would fit into Mexico 6 times.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q96",
+  "also": "https://www.wikidata.org/wiki/Q38"
+ },
+ {
+  "fact": "The United Kingdom would fit into Kazakhstan 11 times.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q232",
+  "also": "https://www.wikidata.org/wiki/Q145"
+ },
+ {
+  "fact": "Hungary would fit into Argentina 29 times.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q414",
+  "also": "https://www.wikidata.org/wiki/Q28"
+ },
+ {
+  "fact": "Egypt has 3.1 times the population of Canada on 10% of the land.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q79",
+  "also": "https://www.wikidata.org/wiki/Q16"
+ },
+ {
+  "fact": "Poland has 1.4 times the population of Australia on 4% of the land.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q36",
+  "also": "https://www.wikidata.org/wiki/Q408"
+ },
+ {
+  "fact": "Belgium has 2.1 times the population of Norway on 8% of the land.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q31",
+  "also": "https://www.wikidata.org/wiki/Q20"
+ },
+ {
+  "fact": "If Malta were laid out as a square, you could drive along one side, 18 km, in less than an hour.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q233"
+ },
+ {
+  "fact": "If Singapore were laid out as a square, you could drive along one side, 27 km, in less than an hour.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q334"
+ },
+ {
+  "fact": "If Luxembourg were laid out as a square, you could drive along one side, 51 km, in less than an hour.",
+  "topic": "countries",
+  "source": "https://www.wikidata.org/wiki/Q32"
+ },
+ {
+  "fact": "John Cage's 4′33″ is exactly what it says: 273 seconds during which the performers play nothing.",
+  "topic": "music",
+  "source": "https://www.wikidata.org/wiki/Q12030"
+ },
+ {
+  "fact": "A typical performance of Mahler's Symphony No. 8 runs about 85 minutes.",
+  "topic": "music",
+  "source": "https://www.wikidata.org/wiki/Q270853"
+ },
+ {
+  "fact": "A typical performance of Stravinsky's Rite of Spring runs about 35 minutes.",
+  "topic": "music",
+  "source": "https://www.wikidata.org/wiki/Q206015"
+ },
+ {
+  "fact": "A typical performance of Berlioz's Symphonie fantastique runs about 55 minutes.",
+  "topic": "music",
+  "source": "https://www.wikidata.org/wiki/Q462313"
+ },
+ {
+  "fact": "A typical performance of Smetana's Má vlast runs about 80 minutes.",
+  "topic": "music",
+  "source": "https://www.wikidata.org/wiki/Q1044709"
+ },
+ {
+  "fact": "A typical performance of Vivaldi's Four Seasons runs about 40 minutes.",
+  "topic": "music",
+  "source": "https://www.wikidata.org/wiki/Q12016"
+ },
+ {
+  "fact": "The song November Rain lasts 8 minutes and 57 seconds, so you can hear it 6 times in an hour.",
+  "topic": "music",
+  "source": "https://www.wikidata.org/wiki/Q1142302"
+ },
+ {
+  "fact": "The song Stairway to Heaven lasts 8 minutes and 2 seconds, so you can hear it 7 times in an hour.",
+  "topic": "music",
+  "source": "https://www.wikidata.org/wiki/Q192023"
+ },
+ {
+  "fact": "The song Hotel California lasts 6 minutes and 30 seconds, so you can hear it 9 times in an hour.",
+  "topic": "music",
+  "source": "https://www.wikidata.org/wiki/Q780394"
+ },
+ {
+  "fact": "Puccini's opera Turandot runs for 2.5 hours, or 57 plays of Yellow Submarine.",
+  "topic": "music",
+  "source": "https://www.wikidata.org/wiki/Q207990",
+  "also": "https://www.wikidata.org/wiki/Q832799"
+ },
+ {
+  "fact": "The Mona Lisa is 79.4 cm high and 53.4 cm wide.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q12418"
+ },
+ {
+  "fact": "Girl with a Pearl Earring is 44.5 cm high and 39 cm wide.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q185372"
+ },
+ {
+  "fact": "The Starry Night is 73.7 cm high and 92.1 cm wide.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q45585"
+ },
+ {
+  "fact": "The Night Watch is 363 cm high and 437 cm wide.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q219831"
+ },
+ {
+  "fact": "Las Meninas is 318 cm high and 276 cm wide.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q208758"
+ },
+ {
+  "fact": "Guernica covers the same area as 64 canvases the size of the Mona Lisa.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q175036",
+  "also": "https://www.wikidata.org/wiki/Q12418"
+ },
+ {
+  "fact": "The Night Watch covers the same area as 91 canvases the size of Girl with a Pearl Earring.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q219831",
+  "also": "https://www.wikidata.org/wiki/Q185372"
+ },
+ {
+  "fact": "Liberty Leading the People covers the same area as 45 canvases the size of The Milkmaid.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q29530",
+  "also": "https://www.wikidata.org/wiki/Q167605"
+ },
+ {
+  "fact": "Las Meninas covers the same area as 13 canvases the size of The Starry Night.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q208758",
+  "also": "https://www.wikidata.org/wiki/Q45585"
+ },
+ {
+  "fact": "The Birth of Venus covers the same area as 22 canvases the size of Lady with an Ermine.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q151047",
+  "also": "https://www.wikidata.org/wiki/Q474338"
+ },
+ {
+  "fact": "The Third of May 1808 covers the same area as 31 canvases the size of Impression, Sunrise.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q1091086",
+  "also": "https://www.wikidata.org/wiki/Q328523"
+ },
+ {
+  "fact": "Picasso's Guernica is 7.8 m wide, longer than most parked cars.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q175036"
+ },
+ {
+  "fact": "Klimt's The Kiss is a perfect square: 180 cm on every side.",
+  "topic": "paintings",
+  "source": "https://www.wikidata.org/wiki/Q698487"
+ },
+ {
+  "fact": "The Sahara is 2.8 times the size of India.",
+  "topic": "deserts",
+  "source": "https://www.wikidata.org/wiki/Q6583",
+  "also": "https://www.wikidata.org/wiki/Q668"
+ },
+ {
+  "fact": "The Gobi Desert is more than twice the size of metropolitan France.",
+  "topic": "deserts",
+  "source": "https://en.wikipedia.org/wiki/Gobi_Desert",
+  "also": "https://www.wikidata.org/wiki/Q142"
+ },
+ {
+  "fact": "The Kalahari Desert is 1.8 times the size of Spain.",
+  "topic": "deserts",
+  "source": "https://www.wikidata.org/wiki/Q47700",
+  "also": "https://www.wikidata.org/wiki/Q29"
+ },
+ {
+  "fact": "The Mojave Desert is 1.8 times the size of Ireland.",
+  "topic": "deserts",
+  "source": "https://www.wikidata.org/wiki/Q184355",
+  "also": "https://www.wikidata.org/wiki/Q27"
+ },
+ {
+  "fact": "The Great Victoria Desert is about the size of Finland.",
+  "topic": "deserts",
+  "source": "https://www.wikidata.org/wiki/Q145165",
+  "also": "https://www.wikidata.org/wiki/Q33"
+ },
+ {
+  "fact": "The Taklamakan is 4 times the size of Austria.",
+  "topic": "deserts",
+  "source": "https://www.wikidata.org/wiki/Q132956",
+  "also": "https://www.wikidata.org/wiki/Q40"
+ },
+ {
+  "fact": "Poland has a desert too. The Błędów Desert covers 32 km², so the Sahara is about 288,000 times bigger.",
+  "topic": "deserts",
+  "source": "https://www.wikidata.org/wiki/Q117750",
+  "also": "https://www.wikidata.org/wiki/Q6583"
+ },
+ {
+  "fact": "The Simpson Desert in Australia would cover 49% of Germany.",
+  "topic": "deserts",
+  "source": "https://www.wikidata.org/wiki/Q211839",
+  "also": "https://www.wikidata.org/wiki/Q183"
+ },
+ {
+  "fact": "Death Valley covers 7,770 km², 3 times the area of Luxembourg.",
+  "topic": "deserts",
+  "source": "https://www.wikidata.org/wiki/Q118388",
+  "also": "https://www.wikidata.org/wiki/Q32"
+ },
+ {
+  "fact": "The wings of a golden eagle stretch 203 cm from tip to tip.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q41181"
+ },
+ {
+  "fact": "The wings of a common crane stretch 222 cm from tip to tip.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q4764"
+ },
+ {
+  "fact": "The wings of a white stork stretch 191 cm from tip to tip.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q25352"
+ },
+ {
+  "fact": "The wings of a grey heron stretch 173 cm from tip to tip.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q25273"
+ },
+ {
+  "fact": "The wings of a peregrine falcon stretch 102 cm from tip to tip.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q30535"
+ },
+ {
+  "fact": "The wings of an osprey stretch 160 cm from tip to tip.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q25332"
+ },
+ {
+  "fact": "The wings of a common buzzard stretch 124 cm from tip to tip.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q25385"
+ },
+ {
+  "fact": "A golden eagle has 7.8 times the wingspan of a bullfinch.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q41181",
+  "also": "https://www.wikidata.org/wiki/Q25382"
+ },
+ {
+  "fact": "A great cormorant has 5.8 times the wingspan of a goldfinch.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q25440",
+  "also": "https://www.wikidata.org/wiki/Q25418"
+ },
+ {
+  "fact": "A common crane has 11 times the wingspan of a European robin.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q4764",
+  "also": "https://www.wikidata.org/wiki/Q25334"
+ },
+ {
+  "fact": "A mallard has 3.8 times the wingspan of a great tit.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q25348",
+  "also": "https://www.wikidata.org/wiki/Q25485"
+ },
+ {
+  "fact": "An Airbus A380 has a wingspan of 79.8 m, the same as 39 golden eagles flying wing to wing.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q5830",
+  "also": "https://www.wikidata.org/wiki/Q41181"
+ },
+ {
+  "fact": "With its wings open, a common kingfisher measures just 25 cm.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q79915"
+ },
+ {
+  "fact": "With its wings open, a barn swallow measures just 32 cm.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q25429"
+ },
+ {
+  "fact": "With its wings open, a common nightingale measures just 24 cm.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q25393"
+ },
+ {
+  "fact": "With its wings open, a hoopoe measures just 44 cm.",
+  "topic": "wingspans",
+  "source": "https://www.wikidata.org/wiki/Q25247"
+ },
+ {
+  "fact": "A lion is pregnant for about 108 days.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q140"
+ },
+ {
+  "fact": "A giant panda is pregnant for about 127 days.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q33602"
+ },
+ {
+  "fact": "A capybara is pregnant for about 150 days.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q131538"
+ },
+ {
+  "fact": "A llama is pregnant for about 358 days.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q42569"
+ },
+ {
+  "fact": "A cheetah is pregnant for about 92 days.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q23907"
+ },
+ {
+  "fact": "A guinea pig is pregnant for about 72 days.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q79803"
+ },
+ {
+  "fact": "A jaguar is pregnant for about 100 days.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q35694"
+ },
+ {
+  "fact": "A red fox is pregnant for about 52 days.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q8332"
+ },
+ {
+  "fact": "A water buffalo carries its young for 319 days, 2.1 times as long as a goat.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q42710",
+  "also": "https://www.wikidata.org/wiki/Q2934"
+ },
+ {
+  "fact": "A moose carries its young for 233 days, 4.5 times as long as a red fox.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q35517",
+  "also": "https://www.wikidata.org/wiki/Q8332"
+ },
+ {
+  "fact": "A chimpanzee carries its young for 225 days, 3.6 times as long as a coyote.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q4126704",
+  "also": "https://www.wikidata.org/wiki/Q44299"
+ },
+ {
+  "fact": "An American bison carries its young for 289 days, 4.2 times as long as a Eurasian lynx.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q82728",
+  "also": "https://www.wikidata.org/wiki/Q43375"
+ },
+ {
+  "fact": "A gorilla carries its young for 266 days, 2.9 times as long as a leopard.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q36611",
+  "also": "https://www.wikidata.org/wiki/Q34706"
+ },
+ {
+  "fact": "A llama carries its young for 358 days, 5.1 times as long as a caracal.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q42569",
+  "also": "https://www.wikidata.org/wiki/Q30847"
+ },
+ {
+  "fact": "Pregnancy lasts only about 37 days for a koala.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q36101"
+ },
+ {
+  "fact": "Pregnancy lasts only about 21 days for a Tasmanian devil.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q134964"
+ },
+ {
+  "fact": "Pregnancy lasts only about 38 days for a Eurasian red squirrel.",
+  "topic": "animal babies",
+  "source": "https://www.wikidata.org/wiki/Q4388"
+ },
+ {
+  "fact": "One woolly mammoth weighed as much as 121 dire wolves.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q3699044",
+  "also": "https://www.wikidata.org/wiki/Q496689"
+ },
+ {
+  "fact": "One Triceratops weighed as much as 800 Velociraptors.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q14384",
+  "also": "https://www.wikidata.org/wiki/Q14403"
+ },
+ {
+  "fact": "One whale shark weighs as much as 255 great barracudas.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q80378",
+  "also": "https://www.wikidata.org/wiki/Q2306485"
+ },
+ {
+  "fact": "One straight-tusked elephant weighed as much as 8 woolly rhinos.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q1377999",
+  "also": "https://www.wikidata.org/wiki/Q188949"
+ },
+ {
+  "fact": "One Tyrannosaurus rex weighed as much as 130 Komodo dragons.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q13098211",
+  "also": "https://www.wikidata.org/wiki/Q4504"
+ },
+ {
+  "fact": "One glyptodon weighed as much as 196 dodos.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q131695",
+  "also": "https://www.wikidata.org/wiki/Q43502"
+ },
+ {
+  "fact": "The dodo stood 75 cm tall and weighed around 10.2 kg.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q43502"
+ },
+ {
+  "fact": "The giant moa stood 360 cm tall and weighed around 278 kg.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q899705"
+ },
+ {
+  "fact": "The elephant bird stood 300 cm tall and weighed around 540 kg.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q2638301"
+ },
+ {
+  "fact": "The great auk stood 75 cm tall and weighed around 5 kg.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q189193"
+ },
+ {
+  "fact": "Velociraptor was only 50 cm tall and weighed 15 kg, so forget the version from the films.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q14403"
+ },
+ {
+  "fact": "A giant squid can reach 13.1 m and still weigh only 272 kg.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q13537131"
+ },
+ {
+  "fact": "A common lizard weighs about 5.6 g. A Komodo dragon weighs as much as 12,500 of them.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q204061",
+  "also": "https://www.wikidata.org/wiki/Q4504"
+ },
+ {
+  "fact": "A German wasp weighs around 74 milligrams, so a kilo of them would be about 13,500 wasps.",
+  "topic": "animal sizes",
+  "source": "https://www.wikidata.org/wiki/Q1130274"
+ },
+ {
+  "fact": "The telephone came 97 years before the mobile phone: 1876 against 1973.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q11035",
+  "also": "https://www.wikidata.org/wiki/Q17517"
+ },
+ {
+  "fact": "The battery came 79 years before the incandescent light bulb: 1800 against 1879.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q267298",
+  "also": "https://www.wikidata.org/wiki/Q47616"
+ },
+ {
+  "fact": "The safety bicycle came 18 years before the airplane: 1885 against 1903.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q11442",
+  "also": "https://www.wikidata.org/wiki/Q197"
+ },
+ {
+  "fact": "Morse code came 135 years before email: 1836 against 1971.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q79897",
+  "also": "https://www.wikidata.org/wiki/Q9158"
+ },
+ {
+  "fact": "The sewing machine came 111 years before the vacuum cleaner: 1790 against 1901.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q49013",
+  "also": "https://www.wikidata.org/wiki/Q101674"
+ },
+ {
+  "fact": "Basketball came 4 years before volleyball: 1891 against 1895.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q5372",
+  "also": "https://www.wikidata.org/wiki/Q1734"
+ },
+ {
+  "fact": "The hard disk drive came 34 years before the web browser: 1956 against 1990.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q4439",
+  "also": "https://www.wikidata.org/wiki/Q6368"
+ },
+ {
+  "fact": "The transistor came 11 years before the integrated circuit: 1947 against 1958.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q5339",
+  "also": "https://www.wikidata.org/wiki/Q80831"
+ },
+ {
+  "fact": "The artificial satellite came 32 years before the World Wide Web: 1957 against 1989.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q26540",
+  "also": "https://www.wikidata.org/wiki/Q466"
+ },
+ {
+  "fact": "The tardigrade was discovered in 1773, 124 years before the electron.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q5194",
+  "also": "https://www.wikidata.org/wiki/Q2225"
+ },
+ {
+  "fact": "Uranus was discovered in 1781, 65 years before Neptune.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q324",
+  "also": "https://www.wikidata.org/wiki/Q332"
+ },
+ {
+  "fact": "The Rosetta Stone was discovered in 1799, 175 years before the Terracotta Army.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q48584",
+  "also": "https://www.wikidata.org/wiki/Q47672"
+ },
+ {
+  "fact": "Gustave Eiffel's tower opened 189 years after the piano was invented and 71 years before the laser.",
+  "topic": "inventions and firsts",
+  "source": "https://www.wikidata.org/wiki/Q5994",
+  "also": "https://www.wikidata.org/wiki/Q38867"
+ },
+ {
+  "fact": "A cheetah can hit 120 km/h, which covers 100 m in about 3 seconds.",
+  "topic": "speeds and lifespans",
+  "source": "https://www.wikidata.org/wiki/Q23907"
+ },
+ {
+  "fact": "The Mexican free-tailed bat has been clocked at 162 km/h, faster than a cheetah on land.",
+  "topic": "speeds and lifespans",
+  "source": "https://www.wikidata.org/wiki/Q913930",
+  "also": "https://www.wikidata.org/wiki/Q23907"
+ },
+ {
+  "fact": "A Komodo dragon can sprint at 20 km/h. Most people cannot keep that up for long.",
+  "topic": "speeds and lifespans",
+  "source": "https://www.wikidata.org/wiki/Q4504"
+ },
+ {
+  "fact": "A great white shark can live for around 73 years.",
+  "topic": "speeds and lifespans",
+  "source": "https://www.wikidata.org/wiki/Q129026"
+ },
+ {
+  "fact": "A kakapo can live for around 59 years.",
+  "topic": "speeds and lifespans",
+  "source": "https://www.wikidata.org/wiki/Q179959"
+ },
+ {
+  "fact": "A Komodo dragon can live for around 30 years.",
+  "topic": "speeds and lifespans",
+  "source": "https://www.wikidata.org/wiki/Q4504"
+ },
+ {
+  "fact": "A koala can live for around 10 years.",
+  "topic": "speeds and lifespans",
+  "source": "https://www.wikidata.org/wiki/Q36101"
+ }
+]

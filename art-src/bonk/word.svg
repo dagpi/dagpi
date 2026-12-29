@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- Wide open letters: this word has to read at 70 pixels. -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M56 158C59 220 64 282 72 342M58 160C146 134 160 226 68 242C180 226 176 338 74 342" stroke="#1E2328" stroke-width="70"/>
+<path d="M56 158C59 220 64 282 72 342M58 160C146 134 160 226 68 242C180 226 176 338 74 342" stroke="#F5B93A" stroke-width="42"/>
+<path d="M203 170C158 172 152 332 210 334C266 332 258 168 203 170z" stroke="#1E2328" stroke-width="70"/>
+<path d="M203 170C158 172 152 332 210 334C266 332 258 168 203 170z" stroke="#F5B93A" stroke-width="42"/>
+<path d="M286 330C281 274 281 220 285 168C310 216 332 268 358 320C363 264 360 212 354 160" stroke="#1E2328" stroke-width="70"/>
+<path d="M286 330C281 274 281 220 285 168C310 216 332 268 358 320C363 264 360 212 354 160" stroke="#F5B93A" stroke-width="42"/>
+<path d="M419 166C420 224 424 282 434 344M484 164C466 200 448 228 428 250C454 274 474 304 488 340" stroke="#1E2328" stroke-width="70"/>
+<path d="M419 166C420 224 424 282 434 344M484 164C466 200 448 228 428 250C454 274 474 304 488 340" stroke="#F5B93A" stroke-width="42"/>
+<path d="M55 172L58 200M178 214C182 200 188 192 196 188M284 178L283 206M419 180L420 206" stroke="#fff" stroke-width="11"/>
+<path d="M20 104L10 78M58 92L56 64M446 100L454 72M486 112L502 88" stroke="#1E2328" stroke-width="14"/>
+</g>
+</svg>

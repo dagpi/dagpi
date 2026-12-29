@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- The sleeve is long on purpose: it still reaches the top edge when the hand is at its lowest. -->
+<g stroke="#1E2328" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<path d="M362 -24c-3 74-1 148-7 210-3 40-8 74-25 104l96 26c18-44 26-90 29-140 4-66 4-130 5-200z" fill="#12608F"/>
+<path d="M330 282c30 0 66 10 96 28 10 8 8 26-4 30-34 6-76-6-104-24-10-8-4-32 12-34z" fill="#fff"/>
+<path d="M318 314c-40 0-96 4-150 26-54 22-98 52-112 82-8 20 12 32 34 22 20-10 36-20 54-28-14 14-26 28-32 44-6 20 14 32 34 20 18-12 34-30 52-44-8 14-14 28-16 42-2 20 20 28 36 14 18-16 30-38 46-54-2 10-4 20-2 30 4 18 24 20 36 4 24-32 74-78 122-134-34 4-72-6-102-24z" fill="#fff"/>
+<path d="M206 376c-20 8-42 22-62 40M252 394c-18 10-36 24-54 42M300 400c-8 6-16 14-20 24" fill="none" stroke-width="9"/>
+</g></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- Drawn at about half of the scene, so lines are twice as thick. The pale rim keeps it visible on dark pictures. The fuse is drawn by the effect and starts at 372,152. -->
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M222 142c92-4 176 66 180 162 4 98-74 178-174 182-100 3-182-70-184-166-2-94 74-172 178-178z" fill="#fff" stroke="#fff" stroke-width="50"/>
+<path d="M288 142l46-52 78 66-44 56z" fill="#fff" stroke="#fff" stroke-width="50"/>
+<path d="M288 142l46-52 78 66-44 56z" fill="#55606A" stroke="#1E2328" stroke-width="24"/>
+<path d="M222 142c92-4 176 66 180 162 4 98-74 178-174 182-100 3-182-70-184-166-2-94 74-172 178-178z" fill="#343C44" stroke="#1E2328" stroke-width="24"/>
+<path d="M392 300c8 96-68 172-164 176-60 2-112-24-146-68 40 30 88 42 138 36 92-10 160-66 172-144z" fill="#1E2328"/>
+<path d="M102 292c6-48 36-82 78-96" fill="none" stroke="#fff" stroke-width="30"/>
+<path d="M104 346v2" fill="none" stroke="#fff" stroke-width="28"/>
+</g></svg>

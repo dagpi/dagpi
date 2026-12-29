@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<!-- Goes behind the head: the bases are left open below. -->
+<g stroke="#1E2328" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<path d="M124 236C70 186 62 96 106 22C110 82 146 118 208 134L190 236z" fill="#C22F1F"/>
+<path d="M388 236C442 186 450 96 406 22C402 82 366 118 304 134L322 236z" fill="#C22F1F"/>
+</g>
+<path d="M97 80C95 120 108 154 130 176M415 80C417 120 404 154 382 176" fill="none" stroke="#F08A24" stroke-width="13" stroke-linecap="round"/>
+<path d="M136 120C124 126 112 128 101 126M160 142C148 154 134 162 118 164M376 120C388 126 400 128 411 126M352 142C364 154 378 162 394 164" fill="none" stroke="#1E2328" stroke-width="8" stroke-linecap="round"/>
+</svg>
